@@ -6,7 +6,7 @@
 
 ## **Equipo**
 
-1. [[Francisco Luis Rodríguez]] (Líder de grupo)
+1. [[Francisco Luis Rodríguez|https://github.com/franciscoluisrv]] (Líder de grupo)
 
 <table>
 <tbody>
