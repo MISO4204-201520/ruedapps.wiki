@@ -192,3 +192,103 @@ Este producto maneja una serie de servicios a visualizar a través de un navegad
 Este producto busca generar un despliegue de un conjunto pequeño de funcionalidades para consultas desde un navegador de dispositivo móvil. Tan solo se considera información asociada a requerimientos de información y planeación de rutas, y directorio de servicios.
 
 ![](https://docs.google.com/drawings/image?id=sFoozQeDhNty_XQ_keMoCNw&rev=30&h=146&w=146&ac=1)
+
+* Información y planeación de rutas
+* Directorio de servicios
+
+**Producto 3: Aplicación Móvil**
+
+Este producto busca proveer una aplicación móvil para smartphones, phablets, o tabletas. Se excluyen funcionalidades asociadas a historial de viajes, y planeación de desplazamientos grupales.
+
+![](https://docs.google.com/drawings/image?id=s5HXNBHw5N9IP_7tHELF24A&rev=4&h=147&w=147&ac=1)
+
+* Información y planeación de rutas
+* Directorio de servicios
+* Perfil de usuario
+* Servicio de recogida
+* Mensajes entre ciclistas
+* Integración con redes sociales
+
+***
+
+
+## **Metodología de desarrollo**
+
+Scrum: Metodología basada en los principios de desarrollo ágil, estrategia de desarrollo incremental basada en iteraciones (sprints) y revisiones.
+
+**_Roles y responsabilidades del equipo_**
+
+  1. Product Owner:
+
+    * Prioriza entregables
+    * Define las fechas de entrega y contenido.  
+    * Acuerda con los interesados qué y por qué se hace.
+    * Acepta o rechaza los resultados del sprint.
+
+  2. Scrum Master:
+
+    * Entrena cada participante en el uso correcto de la metodología, los artefactos y las responsabilidades de cada miembro.
+    * Entrena al grupo para que sea más eficiente.  
+    * Protege al grupo de desarrollo de interferencias externas durante el sprint.  
+    * Dirige las reuniones de área del scrum.
+
+  3. Scrum Team:
+
+    * Es un equipo basado en autogestión y auto-organización
+    * Implementa los entregables
+    * Las funciones de los miembros son transversales. Cada habilidad necesaria para crear un entregable tiene que encontrarse en el grupo.
+    * Define el cómo se implementará la funcionalidad dentro de los entregables
+
+**_Artefactos_**
+
+  1. Product Backlog:
+  
+    * Lista priorizada de las características que va a tener el producto
+    * Mantenida por el product owner
+    * Se puede actualizar en cualquier momento.
+
+  2. Sprint Backlog:
+
+    * Lista de los ítems que deben ser entregados en el sprint actual.
+
+  3. Burndown chart:
+
+    * Gráfico que demuestra cuánto trabajo hace falta en el sprint actual.
+    * Actualizado diariamente por el scrum master.
+
+**_Actividades_**
+
+  1. Planificación del sprint: Definición y estimación de requerimientos según prioridades
+  2. Sprint: Iteración o ciclo de desarrollo
+  3. Scrum: Reunión en donde cada integrante expone : lo que hizo desde la reunión anterior, lo que va a hacer el día actual y que problemas o riesgos pueden afectar el avance.
+  4. Revisión del sprint: Presentación y revisión de los resultados.
+  5. Retrospectiva: Retroalimentación dirigido al mejoramiento continuo de la forma de trabajo.
+
+**_Calendario de Actividades_**
+
+<table>
+<tr>
+<th>ACTIVIDAD</th>
+<th>FECHA ENTREGA</th>
+</tr>
+<tr>
+<td>Product backlog</td>
+<td align="center">18.08.15</td>
+</tr>
+<tr>
+<td>Sprint 0</td>
+<td align="center">08.09.15</td>
+</tr>
+<tr>
+<td>Sprint 1</td>
+<td align="center">29.09.15</td>
+</tr>
+<tr>
+<td>Sprint 2</td>
+<td align="center">27.10.15</td>
+</tr>
+<tr>
+<td>Sprint 3</td>
+<td align="center">17.11.15</td>
+</tr>
+</table>
