@@ -30,7 +30,7 @@ Ingeniero de Sistemas especializado en el ciclo de vida de desarrollo de softwar
   * Ser un facilitador efectivo en las reuniones
   * Liderar la planeación y el seguimiento del proyecto
 
-2. [[Juan Camilo Beltrán Botero]] (Líder de arquitectura)
+2. [[Juan Camilo Beltrán Botero|https://github.com/juancbeltran]] (Líder de arquitectura)
 
 <table>
 <tbody>
@@ -52,7 +52,7 @@ Ingeniero de Sistemas graduado de la Escuela Colombiana de Ingeniería, trabajo 
   * Liderar la verificación y validación de los requerimientos de variabilidad de la línea contra la arquitectura.
   * Guiar y facilitar la construcción de las vistas estructurales de la arquitectura y su relación con el modelo de variabilidad.
 
-3. [[Jaime Molina]] (Líder del desarrollo de activos)
+3. [[Jaime Molina|https://github.com/jasmo2]] (Líder del desarrollo de activos)
 
 <table>
 <tbody>
@@ -73,7 +73,7 @@ Soy ingeniero mecatronico de pregrado, pero de Sofware por pasión. Eh venido tr
   * Pruebas unitarias
   * Coordinar participación grupo en esta actividad
 
-4. [[Juan Diego Cepeda Mosquera]] (Líder del desarrollo de productos)
+4. [[Juan Diego Cepeda Mosquera|https://github.com/juanshbta69]] (Líder del desarrollo de productos)
 
 <table>
 <tbody>
