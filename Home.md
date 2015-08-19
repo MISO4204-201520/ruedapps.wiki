@@ -213,6 +213,7 @@ Este producto busca proveer una aplicación móvil para smartphones, phablets, o
 * Integración con redes sociales
 
 ***
+***
 
 
 ## **Metodología de desarrollo**
