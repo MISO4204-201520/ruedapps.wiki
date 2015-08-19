@@ -116,6 +116,8 @@ Soy de Bogotá. Recientemente terminé mis estudios de Pregrado de Ingeniería d
   * Definir estándares de nombramiento
   * Administrar el control de cambios y el versionamiento de los artefactos desarrollados
 
+***
+
 
 ## **Descripción productos de la línea**
 
@@ -123,52 +125,50 @@ Soy de Bogotá. Recientemente terminé mis estudios de Pregrado de Ingeniería d
 
 A continuación se presentan los requerimientos comunes y variables a la línea de producto propuesta por el equipo TI sobre Ruedas para el proyecto Ruedapps.
 
-**Información y planeación de rutas**
-* Calcular ruta más corta dado un punto de origen y uno de destino
-* Calcular ruta menos peligrosa dado un punto de origen y uno de destino
-* Visualizar ubicación actual del ciclista
-* Visualizar zonas peligrosas por accidentalidad y robos
-* Visualizar centros de servicio (eg. gasolineras, montallantas, tiendas de accesorios para bicicletas)
-* Visualizar eventos registrados por otros usuarios (eg. desniveles en la vía, robos, accidentes, clima)
-* Registrar eventos (eg. desniveles en la vía, robos, accidentes, clima)
+* **Información y planeación de rutas**
+  * Calcular ruta más corta dado un punto de origen y uno de destino
+  * Calcular ruta menos peligrosa dado un punto de origen y uno de destino
+  * Visualizar ubicación actual del ciclista
+  * Visualizar zonas peligrosas por accidentalidad y robos
+  * Visualizar centros de servicio (eg. gasolineras, montallantas, tiendas de accesorios para bicicletas)
+  * Visualizar eventos registrados por otros usuarios (eg. desniveles en la vía, robos, accidentes, clima)
+  * Registrar eventos (eg. desniveles en la vía, robos, accidentes, clima)
  
-**Directorio de servicios**
-* Registrar proveedor en la plataforma
-* Visualizar servicios disponibles
-* Solicitar servicio de un proveedor (eg. emergencia médica, despinchado de llanta)
+* **Directorio de servicios**
+  * Registrar proveedor en la plataforma
+  * Visualizar servicios disponibles
+  * Solicitar servicio de un proveedor (eg. emergencia médica, despinchado de llanta)
 
-**Perfil de usuario**
-* Ingresar información básica del perfil de usuario
-* Registrar contacto de emergencia
-* Llamar a contacto de emergencia
-* Actualizar experiencia de usuario (basado en aportes a la plataforma, continuidad de uso, creación de eventos, y distancias recorridas)
-* Visualizar información de perfil
+* **Perfil de usuario**
+  * Ingresar información básica del perfil de usuario
+  * Registrar contacto de emergencia
+  * Llamar a contacto de emergencia
+  * Actualizar experiencia de usuario (basado en aportes a la plataforma, continuidad de uso, creación de eventos, y distancias recorridas)
+  * Visualizar información de perfil
 
-**Servicio de recogida**
-* Registrar proveedor
-* Identificar conductores asociados al proveedor
-* Integrar aplicación con servicios del proveedor
-* Solicitar servicio de recogida con bicicleta
+* **Servicio de recogida**
+  * Registrar proveedor
+  * Identificar conductores asociados al proveedor
+  * Integrar aplicación con servicios del proveedor
+  * Solicitar servicio de recogida con bicicleta
 
-**Historial de viajes**
-* Almacenar viaje con información de tiempo, distancia, ruta, y obstáculos en la vía
-*Visualizar información de viajes del historial
+* **Historial de viajes**
+  * Almacenar viaje con información de tiempo, distancia, ruta, y obstáculos en la vía
+  *Visualizar información de viajes del historial
 
-**Mensajes entre ciclistas**
-* Enviar mensaje privado entre dos ciclistas
-* Enviar mensaje privado entre grupo de ciclistas
+* **Mensajes entre ciclistas**
+  * Enviar mensaje privado entre dos ciclistas
+  * Enviar mensaje privado entre grupo de ciclistas
 
-**Planeación de desplazamientos grupales**
-* Crear evento de desplazamiento en grupo con información de hora de salida, y puntos de origen y destino
-* Agregar usuarios a evento de desplazamiento en grupo
-* Aceptar o rechazar asistencia a evento de desplazamiento en grupo
-* Generar recordatorio de evento de desplazamiento en grupo
+* **Planeación de desplazamientos grupales**
+  * Crear evento de desplazamiento en grupo con información de hora de salida, y puntos de origen y destino
+  * Agregar usuarios a evento de desplazamiento en grupo
+  * Aceptar o rechazar asistencia a evento de desplazamiento en grupo
+  * Generar recordatorio de evento de desplazamiento en grupo
 
-**Integración con redes sociales**
-* Sincronizar información de perfil con cuenta de red social
-* Publicar eventos por Twitter, Instagram, Google +, y/o Facebook
-
-***
+* **Integración con redes sociales**
+  * Sincronizar información de perfil con cuenta de red social
+  * Publicar eventos por Twitter, Instagram, Google +, y/o Facebook
 
 **2. Productos**
 
