@@ -97,7 +97,7 @@ Ingeniero de sistemas de la Escuela Colombiana de Ingeniería con tres años de 
   * Identificar problemas con la reutilización de los artefactos
   * Resolver los conflictos
 
-5. [[Lina María Ochoa Venegas]] (Líder de la administración de la configuración)
+5. [[Lina María Ochoa Venegas|https://github.com/lmove]] (Líder de la administración de la configuración)
 
 <table>
 <tbody>
