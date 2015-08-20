@@ -296,3 +296,9 @@ Scrum: Metodología basada en los principios de desarrollo ágil, estrategia de 
 <td align="center">17.11.15</td>
 </tr>
 </table>
+***
+## **Entregables**
+**_Lean Canvas_**
+![Canvas](https://www.dropbox.com/s/913x5938n3eqr8l/Lean%20Canvas%20-%20Leanstack.png?dl=0)
+**_Lean _**
+[Presentación](https://drive.google.com/open?id=1-PRXZYaCTlmTEPuUdlBk8M0HjX5RNXkjvlzNjUStQpA)
