@@ -36,8 +36,9 @@ _La presentación de información de rutas para ciclistas es el servicio base pa
 
 + **Diagrama**
 
-![](https://drive.google.com/open?id=0B0mdh-8lnZhAOGdibWNMUVN2V2M)
+![](https://lh3.googleusercontent.com/tJYgKAI50dZmOpwXPcvZSHA2vwi_TvDWgAtGyMbwnXigrNCHSxZ1svWoY3ULiTW3WqSLW7g2H7jWyf4=w1256-h608-rw)
 
+***
 ### **2. Directorio de servicios**
 
 _Este módulo permite la centralización de los servicios de interés para los ciclistas, y la solicitud de los mismos_
@@ -67,6 +68,9 @@ _Este módulo permite la centralización de los servicios de interés para los c
 
 + **Diagrama**
 
+![](https://lh6.googleusercontent.com/3elJLI_jv6tVjVBKCq8jcm-PVAVtZz6RMyUNg-XCEC1-PUlmD3OzFeVpK955IwzQv-m-9IDWz6EmfgQ=w1256-h608-rw)
+
+***
 ### **3. Perfil de usuario**
 
   _El perfil de usuario es de vital importancia dentro de la aplicación, para poder realizar un seguimiento de las actividades de cada individuo, que son de interés a los proveedores de servicios_
@@ -89,6 +93,11 @@ _Este módulo permite la centralización de los servicios de interés para los c
   + **Visualizar información de perfil (obligatorio)**
     + Cada usuario tendrá acceso a editar su perfil y a visualizar información de otros perfiles, como nombre y tipo de usuario.
 
++ **Diagrama**
+
+![](https://lh5.googleusercontent.com/L4cybZMwyuTdymo0tOvx1zev9sMI9R4rPJPXh7-Ayb3b_yDlv3jCnt5i9aFhb_dYXbg9wMO-b-mAX9g=w1256-h608-rw)
+
+***
 ### **4. Servicio de recogida**
 
 _Considerado como un servicio que depende de la movilidad, el servicio de recogida permite a los ciclistas solicitar un vehículo automotor que los desplace a un destino de la ciudad junto con su bicicleta._
@@ -111,6 +120,11 @@ _Considerado como un servicio que depende de la movilidad, el servicio de recogi
   + **Cambiar estado**
     + Un proveedor puede cambiar su estado de disponible a ocupado, o viceversa.
 
++ **Diagrama**
+
+![](https://lh4.googleusercontent.com/Wmx_2Aw2ZFgRl9KCFONvoFFBopV-bgdL6Zb569x1ImctoMovtXZACtd5oaqKJuicfoxmWPgNT6bl378=w1256-h608-rw)
+
+***
 ### **5. Planeación de desplazamientos grupales**
 
 _Este módulo permite la administración de las actividades de desplazamientos grupales entre los usuarios ciclistas de la aplicación._
@@ -126,6 +140,10 @@ _Este módulo permite la administración de las actividades de desplazamientos g
 
   + **Crear recordatorio de evento de desplazamiento en grupo (opcional)**
     + Permite al actor crear una alerta recordatoria relacionada a un evento de desplazamiento grupal, estas alertas son de tipo “push” enviadas al dispositivo movil del actor, para configurar las alertas, el actor ingresa al sistema, selecciona la opciòn de alerta a eventos de desplazamiento, el sistema muestra la lista de eventos a los cuales el actor está inscrito, el actor selecciona el evento para el cual desea crear la alerta de recordatorio, el sistema solicita el número de horas de antelación y la periodicidad de las alertas, después de ingresar la información requerida, el actor selecciona generar recordatorio. El sistema de forma automática envìa las notificaciones programadas al dispositivo movil del actor.
+
++ **Diagrama**
+
+![](https://lh4.googleusercontent.com/UJLVfD8Os2SlyvZ5Fw7Qy7llpLmSUC84RCoZUZMmRfY-4nmtz5pq6XTVo3hqD3ZXLawrz0feAgobGs4=w1256-h608-rw)
 
 ***
 <table>
