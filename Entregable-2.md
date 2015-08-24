@@ -150,50 +150,50 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          <td>
             Buscar ruta más corta
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Buscar ruta más segura
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Ver ubicación actual
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Ver zonas peligrosas
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Ver centros de servicio
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Consultar eventos reportados
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Registrar evento
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td colspan="3">
@@ -204,29 +204,29 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          <td>
             Crear evento grupal de desplazamiento
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Registrar / retirar  usuario a evento de desplazamiento
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Aceptar/rechazar asistencia a evento de desplazamiento en grupo
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Crear recordatorio de evento de desplazamiento en grupo
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td colspan="3">
@@ -237,43 +237,43 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          <td>
             Registrar usuario individualmente
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center">√</td>
       </tr>
       <tr>
          <td>
             Visualizar información de perfil
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Iniciar sesión
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center">√</td>
       </tr>
       <tr>
          <td>
             Registrar a contacto de emergencia
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Llamar a contacto de emergencia
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Actualizar Experiencia de usuario
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center">√</td>
       </tr>
       <tr>
          <td colspan="3">
@@ -284,36 +284,36 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          <td>
             Solicitar servicio
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Visualizar servicio
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Buscar servicio
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Listar servicios
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Aceptar solicitud
          </td>
-         <td></td>
-         <td></td>
+         <td align="center"></td>
+         <td align="center">√</td>
       </tr>
       <tr>
          <td colspan="3">
@@ -324,29 +324,29 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          <td>
             Solicitar servicio
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Calificar servicio
          </td>
-         <td></td>
-         <td></td>
+         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Aceptar servicio
          </td>
-         <td></td>
-         <td></td>
+         <td align="center"></td>
+         <td align="center">√</td>
       </tr>
       <tr>
          <td>
             Cambiar servicio
          </td>
-         <td></td>
-         <td></td>
+         <td align="center"></td>
+         <td align="center">√</td>
       </tr>
    </tbody>
 </table>
