@@ -127,4 +127,226 @@ _Este módulo permite la administración de las actividades de desplazamientos g
   + **Crear recordatorio de evento de desplazamiento en grupo (opcional)**
     + Permite al actor crear una alerta recordatoria relacionada a un evento de desplazamiento grupal, estas alertas son de tipo “push” enviadas al dispositivo movil del actor, para configurar las alertas, el actor ingresa al sistema, selecciona la opciòn de alerta a eventos de desplazamiento, el sistema muestra la lista de eventos a los cuales el actor está inscrito, el actor selecciona el evento para el cual desea crear la alerta de recordatorio, el sistema solicita el número de horas de antelación y la periodicidad de las alertas, después de ingresar la información requerida, el actor selecciona generar recordatorio. El sistema de forma automática envìa las notificaciones programadas al dispositivo movil del actor.
 
-## Opcionales
+***
+<table>
+   <tbody>
+      <tr>
+         <td>
+            Subsistemas y casos de uso
+         </td>
+         <td>
+            Ciclista
+         </td>
+         <td>
+            Prestador de servicios
+         </td>
+      </tr>
+      <tr>
+         <td colspan="3">
+            Información y Planeación de Rutas
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Buscar ruta más corta
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Buscar ruta más segura
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Ver ubicación actual
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Ver zonas peligrosas
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Ver centros de servicio
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Consultar eventos reportados
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Registrar evento
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td colspan="3">
+            Planeación de Desplazamientos Grupales
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Crear evento grupal de desplazamiento
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Registrar / retirar  usuario a evento de desplazamiento
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Aceptar/rechazar asistencia a evento de desplazamiento en grupo
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Crear recordatorio de evento de desplazamiento en grupo
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td colspan="3">
+            Perfil de Usuario
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Registrar usuario individualmente
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Visualizar información de perfil
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Iniciar sesión
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Registrar a contacto de emergencia
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Llamar a contacto de emergencia
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Actualizar Experiencia de usuario
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td colspan="3">
+            Directorio de Servicios
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Solicitar servicio
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Visualizar servicio
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Buscar servicio
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Listar servicios
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Aceptar solicitud
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td colspan="3">
+            Servicio de Recogida
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Solicitar servicio
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Calificar servicio
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Aceptar servicio
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+      <tr>
+         <td>
+            Cambiar servicio
+         </td>
+         <td></td>
+         <td></td>
+      </tr>
+   </tbody>
+</table>
