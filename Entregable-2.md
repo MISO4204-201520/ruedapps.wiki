@@ -6,7 +6,8 @@
 
 * Ciclista - segmento de mercado Usuario final
 * Prestador de servicios - segmento de mercado Intermediario
- 
+
+***
 ## **Subsitemas y Casos de uso**
 
 ### **1. Información y planeación de rutas**
