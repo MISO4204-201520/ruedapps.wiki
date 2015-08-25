@@ -75,22 +75,22 @@ _Este módulo permite la centralización de los servicios de interés para los c
 
   _El perfil de usuario es de vital importancia dentro de la aplicación, para poder realizar un seguimiento de las actividades de cada individuo, que son de interés a los proveedores de servicios_
 
-  + **Registrar usuario individual(obligatorio)**
+  + **Registrar usuario individual**
     + Sin importar el tipo de usuario - ciclista ó proveedor - debe registrar un perfil en la plataforma. Es la forma como TISobreRuedas podrá obtener información de sus usuarios y de cómo ellos se desempeñan en cuanto a recorridos o promocionandose (proveedores de servicios)
 
-  + **Iniciar sesión(obligatorio)**
+  + **Iniciar sesión**
     + Es la forma con la cual el usuario puede acceder desde diferentes dispositivos, asociar su perfil y acceder a los servicios exclusivos para usuarios registrados.
 
-  + **Registrar contacto de emergencia(Opcional)**
+  + **Registrar contacto de emergencia**
     + En está funcionalidad se quiere dar la opción de comunicar algún tipo de anomalía a un contacto escogido por el mismo usuario
 
-  + **Llamar a contacto de emergencia(Opcional)**
+  + **Llamar a contacto de emergencia**
     + Al tener algún tipo de percance el usuario podrá realizar una llamada con un boton sin marcar ningún número.
 
-  + **Actualizar experiencia de usuario(Opcional) (basado en aportes a la plataforma, continuidad de uso, creación de eventos, y distancias recorridas)**
+  + **Actualizar experiencia de usuario (basado en aportes a la plataforma, continuidad de uso, creación de eventos, y distancias recorridas)**
     + Con base en los datos que los usuarios aportan a la plataforma se irán recomendando que tipo de cosas los usuarios podrían dar información sobre eventos cerca de la zona sobre la cual transita o descuentos de tiendas que estén cerca.
 
-  + **Visualizar información de perfil (obligatorio)**
+  + **Visualizar información de perfil**
     + Cada usuario tendrá acceso a editar su perfil y a visualizar información de otros perfiles, como nombre y tipo de usuario.
 
 + **Diagrama**
@@ -129,16 +129,16 @@ _Considerado como un servicio que depende de la movilidad, el servicio de recogi
 
 _Este módulo permite la administración de las actividades de desplazamientos grupales entre los usuarios ciclistas de la aplicación._
 
-  + **Crear evento grupal de desplazamiento (obligatorio)**
+  + **Crear evento grupal de desplazamiento**
     + Permite crear un evento asociado a una actividad de desplazamiento grupal, para esto el actor ingresa al sistema selecciona la opción crear evento grupal, ingresa la información de fecha y hora inicio, punto de destino, puntos de origen y usuarios invitados al evento. Una vez ingresados los datos requeridos el actor selecciona “Crear Evento”, el evento es creado en el sistema y se envía una notificación a los usuarios invitados.
 
-  + **Registrar / retirar  usuario a evento de desplazamiento en grupo (obligatorio)**
+  + **Registrar / retirar  usuario a evento de desplazamiento en grupo**
     + Permite al actor registrarse o retirarse de un evento de desplazamiento grupal, para esto el actor ingresa al sistema, selecciona la opción de eventos grupales, el sistema muestra la lista de eventos disponibles para registrarse / retirarse, el actor selecciona el evento, se muestran los detalle del evento seleccionado, si el usuario ya se encuentra registrado aparece la opción de retiro de lo contrario aparece la opción de registro, el actor selecciona la opción disponible.
 
-  + **Aceptar/rechazar asistencia a evento de desplazamiento en grupo (obligatorio)**
+  + **Aceptar/rechazar asistencia a evento de desplazamiento en grupo**
     + Permite al actor aceptar o rechazar la invitación a participar en un evento grupal de desplazamiento, para esto el actor ingresa al sistema, selecciona la opción de ver invitaciones pendientes, el sistema muestra una la lista con esta información, el actor selecciona la invitación que desea aceptar o rechazar, se despliegan los detalles de la invitación, el actor selecciona la opción de rechazar o aceptar invitación.
 
-  + **Crear recordatorio de evento de desplazamiento en grupo (opcional)**
+  + **Crear recordatorio de evento de desplazamiento en grupo**
     + Permite al actor crear una alerta recordatoria relacionada a un evento de desplazamiento grupal, estas alertas son de tipo “push” enviadas al dispositivo movil del actor, para configurar las alertas, el actor ingresa al sistema, selecciona la opciòn de alerta a eventos de desplazamiento, el sistema muestra la lista de eventos a los cuales el actor está inscrito, el actor selecciona el evento para el cual desea crear la alerta de recordatorio, el sistema solicita el número de horas de antelación y la periodicidad de las alertas, después de ingresar la información requerida, el actor selecciona generar recordatorio. El sistema de forma automática envìa las notificaciones programadas al dispositivo movil del actor.
 
 + **Diagrama**
