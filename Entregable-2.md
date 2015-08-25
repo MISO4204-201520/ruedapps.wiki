@@ -146,18 +146,18 @@ _Este módulo permite la administración de las actividades de desplazamientos g
    <tbody>
       <tr>
          <td>
-            Subsistemas y casos de uso
+            ### Subsistemas y casos de uso
          </td>
          <td>
-            Ciclista
+            ### Ciclista
          </td>
          <td>
-            Prestador de servicios
+            ### Prestador de servicios
          </td>
       </tr>
       <tr>
          <td colspan="3">
-            Información y Planeación de Rutas
+            **Información y Planeación de Rutas**
          </td>
       </tr>
       <tr>
@@ -211,7 +211,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
       </tr>
       <tr>
          <td colspan="3">
-            Planeación de Desplazamientos Grupales
+            **Planeación de Desplazamientos Grupales**
          </td>
       </tr>
       <tr>
@@ -244,7 +244,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
       </tr>
       <tr>
          <td colspan="3">
-            Perfil de Usuario
+            **Perfil de Usuario**
          </td>
       </tr>
       <tr>
@@ -291,7 +291,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
       </tr>
       <tr>
          <td colspan="3">
-            Directorio de Servicios
+           **Directorio de Servicios**
          </td>
       </tr>
       <tr>
@@ -331,7 +331,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
       </tr>
       <tr>
          <td colspan="3">
-            Servicio de Recogida
+            **Servicio de Recogida**
          </td>
       </tr>
       <tr>
