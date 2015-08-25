@@ -37,7 +37,6 @@ _La presentación de información de rutas para ciclistas es el servicio base pa
 + **Diagrama**
 
 ![](https://docs.google.com/drawings/d/159xhX8VcWkLw_K2pplouBMLbKS7yKjNp6GvYOSIjewg/pub?w=960&h=720)
-
 ***
 ### **2. Directorio de servicios**
 
@@ -69,7 +68,6 @@ _Este módulo permite la centralización de los servicios de interés para los c
 + **Diagrama**
 
 ![](https://docs.google.com/drawings/d/14N10BkY4Bp4BV-osc8MhU10znNKO_-BpRUiQDqIPpg8/pub?w=960&h=720)
-
 ***
 ### **3. Perfil de usuario**
 
@@ -96,7 +94,6 @@ _Este módulo permite la centralización de los servicios de interés para los c
 + **Diagrama**
 
 ![](https://docs.google.com/drawings/d/1eOWrSGUs8uJ5cNj-uKvNT2l0hPvu0-rbnNR3WQvAWtM/pub?w=960&h=720)
-
 ***
 ### **4. Servicio de recogida**
 
@@ -123,7 +120,6 @@ _Considerado como un servicio que depende de la movilidad, el servicio de recogi
 + **Diagrama**
 
 ![](https://docs.google.com/drawings/d/11CR8KsoLkqml2knQWDppg71bD6TFEMZ75B_7JJyqgVc/pub?w=960&h=720)
-
 ***
 ### **5. Planeación de desplazamientos grupales**
 
@@ -144,7 +140,6 @@ _Este módulo permite la administración de las actividades de desplazamientos g
 + **Diagrama**
 
 ![](https://docs.google.com/drawings/d/1qKnj21FXNAPmBmCgEA_X6JDAoUwRnTM18gbI2-2z13o/pub?w=960&h=720)
-
 ***
 <table>
    <tbody>
