@@ -9,8 +9,7 @@
 ### **1. Directorio de Servicios \<\<kernel\>\>**
 _Este módulo permite la centralización de los servicios de interés para los ciclistas, y la solicitud de los mismos._
 
- + **Registrar categorías de servicios \<\<kernel\>\>**
-    + Con este módulo se diferenciará que categorías de los diferentes productos en la plataforma y\o tienda.
+ + **Registrar categorías de servicios \<\<kernel\>\>**: con este módulo se diferenciará que categorías de los diferentes productos en la plataforma y\o tienda.
 
  + **Visualizar servicios disponibles \<\<kernel\>\>**
     + Un ciclista puede visualizar el detalle de un servicio prestado por un proveedor. Incluye descripción del servicio, proveedor, horario de atención, ubicación, y precio.
