@@ -24,3 +24,19 @@ _Este módulo permite la centralización de los servicios de interés para los c
  + **Solicitar servicio de un proveedor (eg. emergencia médica, despinchado de llanta) \<\<optional\>\>**: el ciclista toma la decisión de contactar al proveedor pidiendo el servicio; se requiere que el proveedor esté activo.
  
  + **Solicitar servicio de un proveedor (eg. emergencia médica, despinchado de llanta) \<\<optional\>\>**: el ciclista toma la decisión de contactar al proveedor pidiendo el servicio; se requiere que el proveedor esté activo.
+
+
+### **2. Perfil \<\<kernel\>\>**
+_La parte social consta del registro e inclusión de usuario sin importar que sean ciclistas o proveedores de servicios. Al acceder individualmente a sus perfiles los usuarios tienen acceso a funcionalidades._
+
+ + **Registrarse \<\<kernel\>\>** : sin importar el tipo de usuario (ciclista o proveedor) debe registrar un perfil en la plataforma que incluye como mínimo un correo electrónico y una contraseña.
+
+ + **Iniciar sesión \<\<kernel\>\>** : es la forma con la cual el usuario puede acceder desde diferentes dispositivos, asociar su perfil y acceder a los servicios exclusivos para usuarios registrados.
+
+ + **Cerrar sesión \<\<kernel\>\>** : permite al usuario salir de forma segura de la plataforma.
+
+ + **Ingresar información del perfil de usuario \<\<optional\>\>** : permite ingresar información adicional del usuario como género, fecha de nacimiento, nombres, entre otros.
+
+ + **Actualizar experiencia de usuario \<\<optional\>\>** : se define una experiencia de usuario basado en un valor que se calcula por aportes del usuario a la plataforma, continuidad de uso, creación de eventos, y distancias recorridas.
+
+ + **Visualizar información de perfil \<\<kernel\>\>** : cada usuario podrá visualizar información de su propio perfil.
