@@ -108,6 +108,8 @@ _Área encargada de administrar eventos relacionados con varios usuarios, desde 
 ### **7. Alquiler de Bicicletas \<\<optional\>\>**
 _Área encargada de administrar eventos relacionados con varios usuarios, desde su creación hasta la modificación._
 
+![](https://docs.google.com/drawings/d/1Oc5SQhjQSMzIplcvz4L8XlLg5AywhTH9u_k91AoHnyI/pub?w=960&h=720)
+
  + **Registrar proveedor en la plataforma \<\<kernel\>\>**: (incluir información de tarifas, horarios, puntos de alquiler y entrega). El proveedor de servicios es el encargado de registrar su negocio y asociarlo con su perfil de usuario.
 
  + **Visualizar ubicación de proveedores \<\<kernel\>\>**: Un ciclista puede visualizar el detalle de un servicio prestado por un proveedor. Incluye descripción del servicio, proveedor, horario de atención, ubicación, y precio.
@@ -151,4 +153,3 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
 
 
  + **Registrar envío de producto  \<\<optional\>\>**:  requiere que el ciclista compre el producto en línea, Luego se dará la opción de enviarlo al lugar acordado con el ciclista o que el pase por el producto a la tienda directamente.
-
