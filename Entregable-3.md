@@ -55,9 +55,14 @@ _El usuario es capaz de ir de A a B utilizando una ruta recomendada por la aplic
 
  + **Crear evento de accidente o robo \<\<optional\>\>**: permite crear un evento de accidente o robo para demarcar las zonas inseguras de la ciudad.
 
-Comunicación <<optional>>
+
+### **Comunicación \<\<optional\>\>**
 Módulo encargado de establecer una comunicación por chat entre uno o varios usuarios.
-Enviar mensaje a un usuario <<kernel>> : permite el envío de mensajes por chat a un usuario registrado en el sistema y en los contactos del remitente.
-Recibir mensaje de un usuario <<kernel>> : permite la recepción de mensajes por chat de un usuario registrado en el sistema y en los contactos del remitente.
-Enviar mensaje a un grupo <<optional>> : permite el envío de mensajes por chat a un grupo de usuarios registrados en el sistema y parte de uno de los grupos de desplazamiento.
-Recibir mensaje de un grupo <<optional>> : permite la recepción de mensajes por chat a un grupo de usuarios registrados en el sistema y parte de uno de los grupos de desplazamiento.
+
+ + **Enviar mensaje a un usuario \<\<kernel\>\>**: permite el envío de mensajes por chat a un usuario registrado en el sistema y en los contactos del remitente.
+
+ + **Recibir mensaje de un usuario \<\<kernel\>\>**: permite la recepción de mensajes por chat de un usuario registrado en el sistema y en los contactos del remitente.
+
+ + **Enviar mensaje a un grupo \<\<optional\>\>**: permite el envío de mensajes por chat a un grupo de usuarios registrados en el sistema y parte de uno de los grupos de desplazamiento.
+
+ + **Recibir mensaje de un grupo \<\<optional\>\>**: permite la recepción de mensajes por chat a un grupo de usuarios registrados en el sistema y parte de uno de los grupos de desplazamiento.
