@@ -63,6 +63,8 @@ _El usuario es capaz de ir de A a B utilizando una ruta recomendada por la aplic
 ### **4. Comunicación \<\<optional\>\>**
 Módulo encargado de establecer una comunicación por chat entre uno o varios usuarios.
 
+![](https://docs.google.com/drawings/d/154tGbTfRSTEa0F3Ib_D98x33fD6Ia8QIRatDpAVdaiw/pub?w=960&h=720)
+
  + **Enviar mensaje a un usuario \<\<kernel\>\>**: permite el envío de mensajes por chat a un usuario registrado en el sistema y en los contactos del remitente.
 
  + **Recibir mensaje de un usuario \<\<kernel\>\>**: permite la recepción de mensajes por chat de un usuario registrado en el sistema y en los contactos del remitente.
@@ -75,6 +77,8 @@ Módulo encargado de establecer una comunicación por chat entre uno o varios us
 ### **5. Historial de Viajes \<\<optional\>\>**
 _Se encarga de de toda la administración individual de los registros en varios aspectos._
 
+![](https://docs.google.com/drawings/d/1VOmjcEvh_xfnzZ0lVWrI7FMfUxFIP-5_nf8povk2lvg/pub?w=960&h=720)
+
  + **Almacenar información de viaje \<\<kernel\>\>**: almacena viaje en el historial con información punto de origen, punto de destino, distancia, tiempo, paradas, calorías, clima
 
  + **Visualizar listado de viajes del historial \<\<kernel\>\>**: lista todos los viajes almacenados en el historial de viajes.
@@ -86,8 +90,10 @@ _Se encarga de de toda la administración individual de los registros en varios 
  + **Generar reporte \<\<optional\>\>**: genera un reporte semanal o mensual con información de distancia total, distancia promedio por día, tiempo total, tiempo promedio por día, paradas totales, paradas promedio por día, calorías totales, calorías promedio por día, puntos de origen y puntos de destino.
 
 
-### **6. Desplazamiento Grupales \<\<optional\>\>**
+### **6. Desplazamiento Grupal \<\<optional\>\>**
 _Área encargada de administrar eventos relacionados con varios usuarios, desde su creación hasta la modificación._
+
+![](https://docs.google.com/drawings/d/1tXGTaGhWMsuj4aD-orSIIR_3fdWj-zP8a7vFKXzk60M/pub?w=960&h=720)
 
  + **Crear evento de desplazamiento en grupo \<\<kernel\>\>**: crea evento de desplazamiento en grupo con información de frecuencia, hora de salida, y puntos de origen y destino.
 
@@ -104,7 +110,6 @@ _Área encargada de administrar eventos relacionados con varios usuarios, desde 
  + **Rechazar asistencia al evento \<\<kernel\>\>**: permite que un usuario invitado a un evento rechace la invitación al mismo para confirmar su asistencia.
 
  + **Generar recordatorio de evento de desplazamiento en grupo \<\<optional\>\>**: crea un recordatorio de asistencia a un evento de desplazamiento grupal
-
 
 
 ### **7. Alquiler de Bicicletas \<\<optional\>\>**
@@ -129,19 +134,20 @@ _Área encargada de administrar eventos relacionados con varios usuarios, desde 
  + **Visualizar información de la bicicleta \<\<kernel\>\>**: El ciclista verá las opciones de la bicicletas que hay en el local.
 
 
-
-
 ### **8. Integración con Redes Sociales \<\<optional\>\>**
 _Este componente permite integrar las aplicaciones con información de usuario de redes sociales._
+
+![](https://docs.google.com/drawings/d/18a5s-ykSTI26qr1PicywffzSEVBSdVMxuizDANGl1iQ/pub?w=960&h=720)
 
  + **Sincronizar información de perfil con cuenta de red social \<\<kernel\>\>**:  Al sincronizar las cuentas el usuario proveerá información como correo electronico, nombre
 
  + **Publicar eventos por la red social \<\<optional\>\>**: Tendrá la opción de que al registrar eventos también pueda compartirlos en redes sociales.
 
 
-
 ### **9. Configurador de bicicletas \<\<optional\>\>**
 _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalmente, es el medio por el cual un prestador de servicio puede monetizar._
+
+![]()
 
  + **Definir categorías de componentes de bicicleta \<\<kernel\>\>**: Como ejemplo; partes de bicicleta, adiciones, como faros y insumos personales como casco.
 
