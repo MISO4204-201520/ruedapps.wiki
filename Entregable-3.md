@@ -56,7 +56,7 @@ _El usuario es capaz de ir de A a B utilizando una ruta recomendada por la aplic
  + **Crear evento de accidente o robo \<\<optional\>\>**: permite crear un evento de accidente o robo para demarcar las zonas inseguras de la ciudad.
 
 
-### **Comunicación \<\<optional\>\>**
+### **4. Comunicación \<\<optional\>\>**
 Módulo encargado de establecer una comunicación por chat entre uno o varios usuarios.
 
  + **Enviar mensaje a un usuario \<\<kernel\>\>**: permite el envío de mensajes por chat a un usuario registrado en el sistema y en los contactos del remitente.
@@ -66,3 +66,17 @@ Módulo encargado de establecer una comunicación por chat entre uno o varios us
  + **Enviar mensaje a un grupo \<\<optional\>\>**: permite el envío de mensajes por chat a un grupo de usuarios registrados en el sistema y parte de uno de los grupos de desplazamiento.
 
  + **Recibir mensaje de un grupo \<\<optional\>\>**: permite la recepción de mensajes por chat a un grupo de usuarios registrados en el sistema y parte de uno de los grupos de desplazamiento.
+
+
+### **5. Historial de Viajes \<\<optional\>\>**
+_Se encarga de de toda la administración individual de los registros en varios aspectos._
+
+ + **Almacenar información de viaje \<\<kernel\>\>**: almacena viaje en el historial con información punto de origen, punto de destino, distancia, tiempo, paradas, calorías, clima
+
+ + **Visualizar listado de viajes del historial \<\<kernel\>\>**: lista todos los viajes almacenados en el historial de viajes.
+
+ + **Visualizar detalle de un viaje del historial \<\<kernel\>\>**: permite visualizar toda la información asociada a un viaje almacenado en el historial de viajes.
+
+ + **Eliminar uno o varios viajes del listado \<\<kernel\>\>**: elimina uno o varios viajes del historial de viajes del usuario.
+
+ + **Generar reporte \<\<optional\>\>**: genera un reporte semanal o mensual con información de distancia total, distancia promedio por día, tiempo total, tiempo promedio por día, paradas totales, paradas promedio por día, calorías totales, calorías promedio por día, puntos de origen y puntos de destino.
