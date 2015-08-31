@@ -40,3 +40,11 @@ _La parte social consta del registro e inclusión de usuario sin importar que se
  + **Actualizar experiencia de usuario \<\<optional\>\>** : se define una experiencia de usuario basado en un valor que se calcula por aportes del usuario a la plataforma, continuidad de uso, creación de eventos, y distancias recorridas.
 
  + **Visualizar información de perfil \<\<kernel\>\>** : cada usuario podrá visualizar información de su propio perfil.
+
+
+Comunicación <<optional>>
+Módulo encargado de establecer una comunicación por chat entre uno o varios usuarios.
+Enviar mensaje a un usuario <<kernel>> : permite el envío de mensajes por chat a un usuario registrado en el sistema y en los contactos del remitente.
+Recibir mensaje de un usuario <<kernel>> : permite la recepción de mensajes por chat de un usuario registrado en el sistema y en los contactos del remitente.
+Enviar mensaje a un grupo <<optional>> : permite el envío de mensajes por chat a un grupo de usuarios registrados en el sistema y parte de uno de los grupos de desplazamiento.
+Recibir mensaje de un grupo <<optional>> : permite la recepción de mensajes por chat a un grupo de usuarios registrados en el sistema y parte de uno de los grupos de desplazamiento.
