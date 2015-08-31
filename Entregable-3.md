@@ -175,7 +175,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
  + **Registrar envío de producto  \<\<optional\>\>**:  requiere que el ciclista compre el producto en línea, Luego se dará la opción de enviarlo al lugar acordado con el ciclista o que el pase por el producto a la tienda directamente.
 
 ***
-# **Diagramas de Clases, Componentes y Despliegue**
+# **Diagramas de Clases, Componentes y Despliegue (Características Comunes)**
 
 ## **Diagrama de Clases**
 
