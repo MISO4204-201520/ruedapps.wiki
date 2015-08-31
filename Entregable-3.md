@@ -133,3 +133,22 @@ _Este componente permite integrar las aplicaciones con información de usuario d
  + **Sincronizar información de perfil con cuenta de red social \<\<kernel\>\>**:  Al sincronizar las cuentas el usuario proveerá información como correo electronico, nombre
 
  + **Publicar eventos por la red social \<\<optional\>\>**: Tendrá la opción de que al registrar eventos también pueda compartirlos en redes sociales.
+
+
+
+### **9. Configurador de bicicletas \<\<optional\>\>**
+_Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalmente, es el medio por el cual un prestador de servicio puede monetizar._
+
+ + **Definir categorías de componentes de bicicleta \<\<kernel\>\>**: Como ejemplo; partes de bicicleta, adiciones, como faros y insumos personales como casco.
+
+ + **Seleccionar producto \<\<kernel\>\>**: El ciclista tendrá la opción de seleccionar piezas por separado o un producto total.
+
+
+ + **Registrar producto \<\<kernel\>\>**:   El proveedor será quien debe registrar todos los productos (bicicletas completas); se debe asociar a una categoría
+
+
+ + **Pagar producto online \<\<optional\>\>**:  El ciclista tendrá la opción de pagarlo en línea o presencialmente.
+
+
+ + **Registrar envío de producto  \<\<optional\>\>**:  requiere que el ciclista compre el producto en línea, Luego se dará la opción de enviarlo al lugar acordado con el ciclista o que el pase por el producto a la tienda directamente.
+
