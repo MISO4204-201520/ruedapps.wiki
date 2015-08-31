@@ -29,6 +29,8 @@ _Este módulo permite la centralización de los servicios de interés para los c
 ### **2. Perfil \<\<kernel\>\>**
 _La parte social consta del registro e inclusión de usuario sin importar que sean ciclistas o proveedores de servicios. Al acceder individualmente a sus perfiles los usuarios tienen acceso a funcionalidades._
 
+![](https://drive.google.com/file/d/0B0mdh-8lnZhAd0ZSNlN6MC1oY3M/view?usp=sharing)
+
  + **Registrarse \<\<kernel\>\>**: sin importar el tipo de usuario (ciclista o proveedor) debe registrar un perfil en la plataforma que incluye como mínimo un correo electrónico y una contraseña.
 
  + **Iniciar sesión \<\<kernel\>\>**: es la forma con la cual el usuario puede acceder desde diferentes dispositivos, asociar su perfil y acceder a los servicios exclusivos para usuarios registrados.
@@ -121,3 +123,13 @@ _Área encargada de administrar eventos relacionados con varios usuarios, desde 
  + **Al finalizar el servicio el proveedor registra la entrega de la bicicleta \<\<kernel\>\>**: permite que un usuario invitado a un evento acepte la invitación al mismo para confirmar su asistencia.
 
  + **Visualizar información de la bicicleta \<\<kernel\>\>**: El ciclista verá las opciones de la bicicletas que hay en el local.
+
+
+
+
+### **8. Integración con Redes Sociales \<\<optional\>\>**
+_Este componente permite integrar las aplicaciones con información de usuario de redes sociales._
+
+ + **Sincronizar información de perfil con cuenta de red social \<\<kernel\>\>**:  Al sincronizar las cuentas el usuario proveerá información como correo electronico, nombre
+
+ + **Publicar eventos por la red social \<\<optional\>\>**: Tendrá la opción de que al registrar eventos también pueda compartirlos en redes sociales.
