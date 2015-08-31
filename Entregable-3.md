@@ -29,18 +29,31 @@ _Este módulo permite la centralización de los servicios de interés para los c
 ### **2. Perfil \<\<kernel\>\>**
 _La parte social consta del registro e inclusión de usuario sin importar que sean ciclistas o proveedores de servicios. Al acceder individualmente a sus perfiles los usuarios tienen acceso a funcionalidades._
 
- + **Registrarse \<\<kernel\>\>** : sin importar el tipo de usuario (ciclista o proveedor) debe registrar un perfil en la plataforma que incluye como mínimo un correo electrónico y una contraseña.
+ + **Registrarse \<\<kernel\>\>**: sin importar el tipo de usuario (ciclista o proveedor) debe registrar un perfil en la plataforma que incluye como mínimo un correo electrónico y una contraseña.
 
- + **Iniciar sesión \<\<kernel\>\>** : es la forma con la cual el usuario puede acceder desde diferentes dispositivos, asociar su perfil y acceder a los servicios exclusivos para usuarios registrados.
+ + **Iniciar sesión \<\<kernel\>\>**: es la forma con la cual el usuario puede acceder desde diferentes dispositivos, asociar su perfil y acceder a los servicios exclusivos para usuarios registrados.
 
- + **Cerrar sesión \<\<kernel\>\>** : permite al usuario salir de forma segura de la plataforma.
+ + **Cerrar sesión \<\<kernel\>\>**: permite al usuario salir de forma segura de la plataforma.
 
- + **Ingresar información del perfil de usuario \<\<optional\>\>** : permite ingresar información adicional del usuario como género, fecha de nacimiento, nombres, entre otros.
+ + **Ingresar información del perfil de usuario \<\<optional\>\>**: permite ingresar información adicional del usuario como género, fecha de nacimiento, nombres, entre otros.
 
- + **Actualizar experiencia de usuario \<\<optional\>\>** : se define una experiencia de usuario basado en un valor que se calcula por aportes del usuario a la plataforma, continuidad de uso, creación de eventos, y distancias recorridas.
+ + **Actualizar experiencia de usuario \<\<optional\>\>**: se define una experiencia de usuario basado en un valor que se calcula por aportes del usuario a la plataforma, continuidad de uso, creación de eventos, y distancias recorridas.
 
- + **Visualizar información de perfil \<\<kernel\>\>** : cada usuario podrá visualizar información de su propio perfil.
+ + **Visualizar información de perfil \<\<kernel\>\>**: cada usuario podrá visualizar información de su propio perfil.
 
+
+### **3. Planeación de Rutas \<\<kernel\>\>**
+_El usuario es capaz de ir de A a B utilizando una ruta recomendada por la aplicación._
+
+ + **Calcular ruta más corta dado un punto de origen y uno de destino \<\<kernel\>\>**: calcula la ruta más corta usando todas las vías disponibles, tanto ciclorrutas como calles y avenidas.
+
+ + **Visualizar ubicación actual del ciclista \<\<kernel\>\>**: ubica al ciclista en el mapa de la ciudad dada su posición actual.
+
+ + **Visualizar zonas peligrosas por accidentalidad o robos \<\<kernel\>\>**: muestra en el mapa lugares donde los demás usuarios han reportado eventos de inseguridad o mala infraestructura.
+
+ + **Visualizar centros de servicio \<\<kernel\>\>**: muestra en el mapa lugares donde se encuentran servicio de montallantas, talleres, tiendas de accesorios para bicicletas, entre otros. Resalta los centros de servicio de acuerdo a la ubicación del ciclista y su cercanía con la ruta actual.
+
+ + **Crear evento de accidente o robo \<\<optional\>\>**: permite crear un evento de accidente o robo para demarcar las zonas inseguras de la ciudad.
 
 Comunicación <<optional>>
 Módulo encargado de establecer una comunicación por chat entre uno o varios usuarios.
