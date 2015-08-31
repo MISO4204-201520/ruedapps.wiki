@@ -9,7 +9,7 @@
 ### **1. Directorio de Servicios \<\<kernel\>\>**
 _Este módulo permite la centralización de los servicios de interés para los ciclistas, y la solicitud de los mismos._
 
-![](https://drive.google.com/file/d/0B0mdh-8lnZhAS1pIbDNSUmgxWUU/view)
+![](https://docs.google.com/drawings/d/1HLsX1FB4NQAL1KFIv9XprENKd9Kbgb5yfcDJ7zcjrK8/pub?w=960&h=720)
 
  + **Registrar categorías de servicios \<\<kernel\>\>**: con este módulo se diferenciará que categorías de los diferentes productos en la plataforma y\o tienda.
 
@@ -29,7 +29,7 @@ _Este módulo permite la centralización de los servicios de interés para los c
 ### **2. Perfil \<\<kernel\>\>**
 _La parte social consta del registro e inclusión de usuario sin importar que sean ciclistas o proveedores de servicios. Al acceder individualmente a sus perfiles los usuarios tienen acceso a funcionalidades._
 
-![](https://drive.google.com/file/d/0B0mdh-8lnZhAd0ZSNlN6MC1oY3M/view?usp=sharing)
+![](https://docs.google.com/drawings/d/1QQybBIt08Mwju9D-apjJ92VVv9cJQHlOq4GXpAssx0M/pub?w=960&h=720)
 
  + **Registrarse \<\<kernel\>\>**: sin importar el tipo de usuario (ciclista o proveedor) debe registrar un perfil en la plataforma que incluye como mínimo un correo electrónico y una contraseña.
 
@@ -46,6 +46,8 @@ _La parte social consta del registro e inclusión de usuario sin importar que se
 
 ### **3. Planeación de Rutas \<\<kernel\>\>**
 _El usuario es capaz de ir de A a B utilizando una ruta recomendada por la aplicación._
+
+![](https://docs.google.com/drawings/d/1EP8e74ycXDkVI8bpbTCkIB53h7pwE_CCS0APVzZGcC4/pub?w=960&h=720)
 
  + **Calcular ruta más corta dado un punto de origen y uno de destino \<\<kernel\>\>**: calcula la ruta más corta usando todas las vías disponibles, tanto ciclorrutas como calles y avenidas.
 
