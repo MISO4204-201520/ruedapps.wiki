@@ -100,3 +100,24 @@ _Área encargada de administrar eventos relacionados con varios usuarios, desde 
  + **Rechazar asistencia al evento \<\<kernel\>\>**: permite que un usuario invitado a un evento rechace la invitación al mismo para confirmar su asistencia.
 
  + **Generar recordatorio de evento de desplazamiento en grupo \<\<optional\>\>**: crea un recordatorio de asistencia a un evento de desplazamiento grupal
+
+
+
+### **7. Alquiler de Bicicletas \<\<optional\>\>**
+_Área encargada de administrar eventos relacionados con varios usuarios, desde su creación hasta la modificación._
+
+ + **Registrar proveedor en la plataforma \<\<kernel\>\>**: (incluir información de tarifas, horarios, puntos de alquiler y entrega). El proveedor de servicios es el encargado de registrar su negocio y asociarlo con su perfil de usuario.
+
+ + **Visualizar ubicación de proveedores \<\<kernel\>\>**: Un ciclista puede visualizar el detalle de un servicio prestado por un proveedor. Incluye descripción del servicio, proveedor, horario de atención, ubicación, y precio.
+
+
+ + **Visualizar información del proveedor \<\<kernel\>\>**: Dará una lista de que proveedores y los nombres de cada uno, pero sin detalles.
+
+ + **Registrar alquiler de bicicleta \<\<kernel\>\>**: El proveedor alquilará únicamente a aquellos usuarios que estén registrados en la plataforma.
+
+
+ + **Registrar entrega de bicicleta\<\<kernel\>\>**: permite eliminar un usuario registrado previamente en el evento.
+
+ + **Al finalizar el servicio el proveedor registra la entrega de la bicicleta \<\<kernel\>\>**: permite que un usuario invitado a un evento acepte la invitación al mismo para confirmar su asistencia.
+
+ + **Visualizar información de la bicicleta \<\<kernel\>\>**: El ciclista verá las opciones de la bicicletas que hay en el local.
