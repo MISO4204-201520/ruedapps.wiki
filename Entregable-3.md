@@ -80,3 +80,23 @@ _Se encarga de de toda la administración individual de los registros en varios 
  + **Eliminar uno o varios viajes del listado \<\<kernel\>\>**: elimina uno o varios viajes del historial de viajes del usuario.
 
  + **Generar reporte \<\<optional\>\>**: genera un reporte semanal o mensual con información de distancia total, distancia promedio por día, tiempo total, tiempo promedio por día, paradas totales, paradas promedio por día, calorías totales, calorías promedio por día, puntos de origen y puntos de destino.
+
+
+### **6. Desplazamiento Grupales \<\<optional\>\>**
+_Área encargada de administrar eventos relacionados con varios usuarios, desde su creación hasta la modificación._
+
+ + **Crear evento de desplazamiento en grupo \<\<kernel\>\>**: crea evento de desplazamiento en grupo con información de frecuencia, hora de salida, y puntos de origen y destino.
+
+ + **Editar evento de desplazamiento en grupo \<\<kernel\>\>**: permite editar la información de un evento de desplazamiento en grupo.
+
+ + **Eliminar evento de desplazamiento en grupo \<\<kernel\>\>**: permite eliminar un evento de desplazamiento en grupo.
+
+ + **Agregar usuario existente a evento \<\<kernel\>\>**: agrega un nuevo usuario registrado en el sistema y contacto del creador del evento.
+
+ + **Eliminar usuario de evento \<\<kernel\>\>**: permite eliminar un usuario registrado previamente en el evento.
+
+ + **Aceptar asistencia al evento \<\<kernel\>\>**: permite que un usuario invitado a un evento acepte la invitación al mismo para confirmar su asistencia.
+
+ + **Rechazar asistencia al evento \<\<kernel\>\>**: permite que un usuario invitado a un evento rechace la invitación al mismo para confirmar su asistencia.
+
+ + **Generar recordatorio de evento de desplazamiento en grupo \<\<optional\>\>**: crea un recordatorio de asistencia a un evento de desplazamiento grupal
