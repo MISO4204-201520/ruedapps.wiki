@@ -1,9 +1,23 @@
+
+***
+# **Diagrama de Variabilidad**
+
+![](https://docs.google.com/drawings/d/1MG3u6aNPonNHuO6zcKwxeE4fCFBGwhMyj41gyl3Kv4M/pub?w=960&h=720)
+
+
+***
+# **Análisis de Variabilidad**
+
+![](https://docs.google.com/drawings/d/1VpJGmc1Zw9tU3Vs-MIVxeQYWSglAfWKFqxUkmEeqhGM/pub?w=960&h=720) 
+
+***
+# **Casos de Uso**
+
 ## **Actores**
 
 * Ciclista - segmento de mercado Usuario final
 * Prestador de servicios - segmento de mercado Intermediario
 
-***
 ## **Subsitemas y Casos de uso**
 
 ### **1. Directorio de Servicios \<\<kernel\>\>**
@@ -147,8 +161,6 @@ _Este componente permite integrar las aplicaciones con información de usuario d
 ### **9. Configurador de bicicletas \<\<optional\>\>**
 _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalmente, es el medio por el cual un prestador de servicio puede monetizar._
 
-![]()
-
  + **Definir categorías de componentes de bicicleta \<\<kernel\>\>**: Como ejemplo; partes de bicicleta, adiciones, como faros y insumos personales como casco.
 
  + **Seleccionar producto \<\<kernel\>\>**: El ciclista tendrá la opción de seleccionar piezas por separado o un producto total.
@@ -161,3 +173,18 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
 
 
  + **Registrar envío de producto  \<\<optional\>\>**:  requiere que el ciclista compre el producto en línea, Luego se dará la opción de enviarlo al lugar acordado con el ciclista o que el pase por el producto a la tienda directamente.
+
+***
+# **Diagramas de Clases, Componentes y Despliegue**
+
+## **Diagrama de Clases**
+
+![](https://docs.google.com/drawings/d/1QTfufFzUvqD7x96wRIhVnykq8T0dMKlepwIIdslYI18/pub?w=960&h=720)
+
+## **Diagrama de Componentes**
+
+![](https://docs.google.com/drawings/d/1Ff7DeyNqd1uPqTKrhHQiHAU89ZliW0jc1TUAQv2Z-5o/pub?w=960&h=720)
+
+## **Diagrama de Despliegue**
+
+![](https://docs.google.com/drawings/d/1F4pdm0JnFsg01qC4K0GaLLIaaaETxPUoGsJ9aRGO4F0/pub?w=960&h=720)
