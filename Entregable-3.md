@@ -188,3 +188,227 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
 ## **Diagrama de Despliegue**
 
 ![](https://docs.google.com/drawings/d/1F4pdm0JnFsg01qC4K0GaLLIaaaETxPUoGsJ9aRGO4F0/pub?w=960&h=720)
+
+***
+<table>
+   <tbody>
+      <tr>
+         <td>
+            SUBSISTEMAS & CASOS DE USO
+         </td>
+         <td>
+            CICLISTA
+         </td>
+         <td>
+            PRESTADOR DE SERVICIOS
+         </td>
+      </tr>
+      <tr>
+         <td colspan="3">
+            INFORMACIÓN Y PLANEACIÓN DE RUTAS
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Buscar ruta más corta
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Buscar ruta más segura
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Ver ubicación actual
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Ver zonas peligrosas
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Ver centros de servicio
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Consultar eventos reportados
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Registrar evento
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td colspan="3">
+            PLANEACIÓN DE DESPLAZAMIENTOS GRUPALES
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Crear evento grupal de desplazamiento
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Registrar / retirar  usuario a evento de desplazamiento
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Aceptar/rechazar asistencia a evento de desplazamiento en grupo
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Crear recordatorio de evento de desplazamiento en grupo
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td colspan="3">
+            PERFIL DE USUARIOS
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Registrar usuario individualmente
+         </td>
+         <td align="center">√</td>
+         <td align="center">√</td>
+      </tr>
+      <tr>
+         <td>
+            Visualizar información de perfil
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Iniciar sesión
+         </td>
+         <td align="center">√</td>
+         <td align="center">√</td>
+      </tr>
+      <tr>
+         <td>
+            Registrar a contacto de emergencia
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Llamar a contacto de emergencia
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Actualizar Experiencia de usuario
+         </td>
+         <td align="center">√</td>
+         <td align="center">√</td>
+      </tr>
+      <tr>
+         <td colspan="3">
+           DIRECTORIO DE SERVICIOS
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Solicitar servicio
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Visualizar servicio
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Buscar servicio
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Listar servicios
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Aceptar solicitud
+         </td>
+         <td align="center"></td>
+         <td align="center">√</td>
+      </tr>
+      <tr>
+         <td colspan="3">
+            SERVICIO DE RECOGIDA
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Solicitar servicio
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Calificar servicio
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Aceptar servicio
+         </td>
+         <td align="center"></td>
+         <td align="center">√</td>
+      </tr>
+      <tr>
+         <td>
+            Cambiar servicio
+         </td>
+         <td align="center"></td>
+         <td align="center">√</td>
+      </tr>
+   </tbody>
+</table>
