@@ -96,47 +96,50 @@ _Este módulo permite la centralización de los servicios de interés para los c
 
 ![](https://docs.google.com/drawings/d/1xeQK5jPwkgAJ3wjnFDqC8aWAkWdvSRo34TBjeUvhYXs/pub?w=960&h=720)
 ***
-### **4. Servicio de recogida**
+### **4. Servicio de recogida** ``<<optional>>``
 
 _Considerado como un servicio que depende de la movilidad, el servicio de recogida permite a los ciclistas solicitar un vehículo automotor que los desplace a un destino de la ciudad junto con su bicicleta._
 
-  + **Solicitar servicio**
+  + **Solicitar servicio** ``<<optional>>``
     + Un ciclista puede solicitar un servicio de recogida (para él y su bicicleta).
 
-  + **Calificar servicio** 
+  + **Calificar servicio**  ``<<optional>>``
     + Un ciclista puede calificar el servicio de recogida prestado por el proveedor después de llegar a su destino.
 
-  + **Registrar**
-    + El proveedor debe registrarse previamente en la plataforma para exponer sus servicios. Registra nombre de la persona, placas del carro, y modelo del carro.
-
-  + **Iniciar sesión** 
+  + **Iniciar sesión** ``<<kernel>>``
     + El proveedor puede iniciar sesión en la plataforma para prestar sus servicios a la comunidad de ciclistas.
 
-  + **Aceptar servicio**
+  + **Aceptar servicio** ``<<kernel>>``
      + Un proveedor puede aceptar la solicitud efectuada por un ciclista. Se muestran las solicitudes por cercanía.
 
-  + **Cambiar estado**
+  + **Cambiar estado** ``<<kernel>>``
     + Un proveedor puede cambiar su estado de disponible a ocupado, o viceversa.
+
+  + **Registrar** ``<<kernel>>``
+    + El proveedor debe registrarse previamente en la plataforma para exponer sus servicios. Registra nombre de la persona, placas del carro, y modelo del carro.
 
 + **Diagrama**
 
 ![](https://docs.google.com/drawings/d/15lHl-Jutm2W27TOPm7YTf2KQ-LJR-j4Puw_ODMpbOvk/pub?w=960&h=720)
 ***
-### **5. Planeación de desplazamientos grupales**
+### **5. Planeación de desplazamientos grupales** ``<<optional>>``
 
 _Este módulo permite la administración de las actividades de desplazamientos grupales entre los usuarios ciclistas de la aplicación._
 
-  + **Crear evento grupal de desplazamiento**
+  + **Crear evento grupal de desplazamiento** ``<<kernel>>``
     + Permite crear un evento asociado a una actividad de desplazamiento grupal, para esto el actor ingresa al sistema selecciona la opción crear evento grupal, ingresa la información de fecha y hora inicio, punto de destino, puntos de origen y usuarios invitados al evento. Una vez ingresados los datos requeridos el actor selecciona “Crear Evento”, el evento es creado en el sistema y se envía una notificación a los usuarios invitados.
 
-  + **Registrar/retirar usuario a evento de desplazamiento en grupo**
+  + **Registrar/retirar usuario a evento de desplazamiento en grupo** ``<<kernel>>``
     + Permite al actor registrarse o retirarse de un evento de desplazamiento grupal, para esto el actor ingresa al sistema, selecciona la opción de eventos grupales, el sistema muestra la lista de eventos disponibles para registrarse / retirarse, el actor selecciona el evento, se muestran los detalle del evento seleccionado, si el usuario ya se encuentra registrado aparece la opción de retiro de lo contrario aparece la opción de registro, el actor selecciona la opción disponible.
 
-  + **Aceptar/rechazar asistencia a evento de desplazamiento en grupo**
+  + **Aceptar/rechazar asistencia a evento de desplazamiento en grupo** ``<<kernel>>``
     + Permite al actor aceptar o rechazar la invitación a participar en un evento grupal de desplazamiento, para esto el actor ingresa al sistema, selecciona la opción de ver invitaciones pendientes, el sistema muestra una la lista con esta información, el actor selecciona la invitación que desea aceptar o rechazar, se despliegan los detalles de la invitación, el actor selecciona la opción de rechazar o aceptar invitación.
 
-  + **Crear recordatorio de evento de desplazamiento en grupo**
-    + Permite al actor crear una alerta recordatoria relacionada a un evento de desplazamiento grupal, estas alertas son de tipo “push” enviadas al dispositivo movil del actor, para configurar las alertas, el actor ingresa al sistema, selecciona la opciòn de alerta a eventos de desplazamiento, el sistema muestra la lista de eventos a los cuales el actor está inscrito, el actor selecciona el evento para el cual desea crear la alerta de recordatorio, el sistema solicita el número de horas de antelación y la periodicidad de las alertas, después de ingresar la información requerida, el actor selecciona generar recordatorio. El sistema de forma automática envìa las notificaciones programadas al dispositivo movil del actor.
+  + **Programar recordatorio de evento de desplazamiento en grupo** ``<<optional>>``
+    + Permite al actor crear una alerta recordatoria relacionada a un evento de desplazamiento grupal, estas alertas son de tipo “push” enviadas al dispositivo móvil del actor, para configurar las alertas, el actor ingresa al sistema, selecciona la opción de alerta a eventos de desplazamiento, el sistema muestra la lista de eventos a los cuales el actor está inscrito, el actor selecciona el evento para el cual desea crear la alerta de recordatorio, el sistema solicita el número de horas de antelación y la periodicidad de las alertas, después de ingresar la información requerida, el actor selecciona generar recordatorio.
+
+  + **Enviar recordatorio de evento de desplazamiento en grupo** ``<<optional>>``
+    + El sistema de forma automática envía las notificaciones programadas al dispositivo móvil del actor.
 
 + **Diagrama**
 
