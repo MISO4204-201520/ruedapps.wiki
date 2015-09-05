@@ -33,8 +33,6 @@ _Este módulo permite la centralización de los servicios de interés para los c
 
  + **Visualizar información del proveedor \<\<kernel\>\>**: dará una lista de que proveedores y los nombres de cada uno, pero sin detalles. 
 
- + **Visualizar zonas peligrosas por accidentalidad y robos**: mostrar en el mapa lugares donde los demás usuarios han reportado eventos de inseguridad o mala 
-
  + **Solicitar servicio de un proveedor (eg. emergencia médica, despinchado de llanta) \<\<optional\>\>**: el ciclista toma la decisión de contactar al proveedor pidiendo el servicio; se requiere que el proveedor esté activo.
 
 
@@ -43,11 +41,9 @@ _La parte social consta del registro e inclusión de usuario sin importar que se
 
 ![](https://docs.google.com/drawings/d/1QQybBIt08Mwju9D-apjJ92VVv9cJQHlOq4GXpAssx0M/pub?w=960&h=720)
 
- + **Registrarse \<\<kernel\>\>**: sin importar el tipo de usuario (ciclista o proveedor) debe registrar un perfil en la plataforma que incluye como mínimo un correo electrónico y una contraseña.
+ + **Registrar \<\<kernel\>\>**: sin importar el tipo de usuario (ciclista o proveedor) debe registrar un perfil en la plataforma que incluye como mínimo un correo electrónico y una contraseña.
 
  + **Iniciar sesión \<\<kernel\>\>**: es la forma con la cual el usuario puede acceder desde diferentes dispositivos, asociar su perfil y acceder a los servicios exclusivos para usuarios registrados.
-
- + **Cerrar sesión \<\<kernel\>\>**: permite al usuario salir de forma segura de la plataforma.
 
  + **Ingresar información del perfil de usuario \<\<optional\>\>**: permite ingresar información adicional del usuario como género, fecha de nacimiento, nombres, entre otros.
 
@@ -203,16 +199,16 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
             SISTEMA
          </td>
       </tr>
+   </theader>
+   <tbody>   
       <tr>
          <td colspan="4">
-            INFORMACIÓN Y PLANEACIÓN DE RUTAS
+           DIRECTORIO DE SERVICIOS
          </td>
       </tr>
-   </theader>
-   <tbody>
       <tr>
          <td>
-            Buscar ruta más corta
+            Registrar categorías de servicios
          </td>
          <td align="center">√</td>
          <td align="center"></td>
@@ -220,7 +216,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td>
-            Buscar ruta más segura
+            Visualizar servicios disponibles
          </td>
          <td align="center">√</td>
          <td align="center"></td>
@@ -228,7 +224,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td>
-            Ver ubicación actual
+            Visualizar información del proveedor
          </td>
          <td align="center">√</td>
          <td align="center"></td>
@@ -236,7 +232,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td>
-            Ver zonas peligrosas
+            Solicitar servicio de un proveedor
          </td>
          <td align="center">√</td>
          <td align="center"></td>
@@ -244,7 +240,28 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td>
-            Ver centros de servicio
+            Registrar proveedor en la plataforma
+         </td>
+         <td align="center"></td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td colspan="4">
+            PERFIL
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Registrar
+         </td>
+         <td align="center">√</td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Iniciar sesión
          </td>
          <td align="center">√</td>
          <td align="center"></td>
@@ -252,7 +269,15 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td>
-            Consultar eventos reportados
+            Ingresar información del perfil de usuario
+         </td>
+         <td align="center">√</td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Actualizar experiencia de usuario
          </td>
          <td align="center">√</td>
          <td align="center"></td>
@@ -260,11 +285,98 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td>
-            Registrar evento
+            Visualizar información de perfil
          </td>
          <td align="center">√</td>
          <td align="center"></td>
          <td align="center"></td>
+      </tr>
+      <tr>
+         <td colspan="4">
+            PLANEACIÓN DE RUTAS
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Calcular ruta más corta dado un punto de origen y uno de destino
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Visualizar ubicación actual del ciclista
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Visualizar zonas peligrosas por accidentalidad o robos
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Visualizar centros de servicio
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Crear evento de accidente o robo
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td colspan="4">
+            COMUNICACIÓN
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Enviar mensaje a un usuario
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Recibir mensaje de un usuario
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Enviar mensaje a un grupo
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Recibir mensaje de un grupo
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td colspan="4">
+            HISTORIAL DE VIAJES
+         </td>
       </tr>
       <tr>
          <td colspan="4">
@@ -310,105 +422,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          <td align="center"></td>
          <td align="center"></td>
          <td align="center">√</td>
-      </tr>
-      <tr>
-         <td colspan="4">
-            PERFIL DE USUARIOS
-         </td>
-      </tr>
-      <tr>
-         <td>
-            Registrar usuario individualmente
-         </td>
-         <td align="center">√</td>
-         <td align="center">√</td>
-         <td align="center"></td>
-      </tr>
-      <tr>
-         <td>
-            Visualizar información de perfil
-         </td>
-         <td align="center">√</td>
-         <td align="center"></td>
-         <td align="center"></td>
-      </tr>
-      <tr>
-         <td>
-            Iniciar sesión
-         </td>
-         <td align="center">√</td>
-         <td align="center">√</td>
-         <td align="center"></td>
-      </tr>
-      <tr>
-         <td>
-            Registrar a contacto de emergencia
-         </td>
-         <td align="center">√</td>
-         <td align="center"></td>
-         <td align="center"></td>
-      </tr>
-      <tr>
-         <td>
-            Llamar a contacto de emergencia
-         </td>
-         <td align="center">√</td>
-         <td align="center"></td>
-         <td align="center"></td>
-      </tr>
-      <tr>
-         <td>
-            Actualizar Experiencia de usuario
-         </td>
-         <td align="center">√</td>
-         <td align="center">√</td>
-         <td align="center"></td>
-      </tr>
-      <tr>
-         <td colspan="4">
-           DIRECTORIO DE SERVICIOS
-         </td>
-      </tr>
-      <tr>
-         <td>
-            Solicitar servicio
-         </td>
-         <td align="center">√</td>
-         <td align="center"></td>
-         <td align="center"></td>
-      </tr>
-      <tr>
-         <td>
-            Visualizar servicio
-         </td>
-         <td align="center">√</td>
-         <td align="center"></td>
-         <td align="center"></td>
-      </tr>
-      <tr>
-         <td>
-            Buscar servicio
-         </td>
-         <td align="center">√</td>
-         <td align="center"></td>
-         <td align="center"></td>
-      </tr>
-      <tr>
-         <td>
-            Listar servicios
-         </td>
-         <td align="center">√</td>
-         <td align="center"></td>
-         <td align="center"></td>
-      </tr>
-      <tr>
-         <td>
-            Aceptar solicitud
-         </td>
-         <td align="center"></td>
-         <td align="center">√</td>
-         <td align="center"></td>
-      </tr>
+      </tr>   
       <tr>
          <td colspan="4">
             SERVICIO DE RECOGIDA
