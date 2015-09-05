@@ -127,7 +127,7 @@ _Área encargada de administrar eventos relacionados con varios usuarios, desde 
 ### **7. Alquiler de Bicicletas \<\<optional\>\>**
 _Área encargada de administrar eventos relacionados con varios usuarios, desde su creación hasta la modificación._
 
-![](https://docs.google.com/drawings/d/1Oc5SQhjQSMzIplcvz4L8XlLg5AywhTH9u_k91AoHnyI/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1fRYYzljejEe_xmfb5rac7vORiVCQC0j9CYNg4oBcqWs/pub?w=960&h=720)
 
  + **Registrar proveedor en la plataforma \<\<kernel\>\>**: (incluir información de tarifas, horarios, puntos de alquiler y entrega). El proveedor de servicios es el encargado de registrar su negocio y asociarlo con su perfil de usuario.
 
