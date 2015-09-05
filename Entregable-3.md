@@ -18,7 +18,7 @@
 * Ciclista - segmento de mercado Usuario final
 * Prestador de servicios - segmento de mercado Intermediario
 
-## **Subsitemas y Casos de uso**
+## **Subsistemas y Casos de uso**
 
 ### **1. Directorio de Servicios \<\<kernel\>\>**
 _Este módulo permite la centralización de los servicios de interés para los ciclistas, y la solicitud de los mismos._
