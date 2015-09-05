@@ -10,87 +10,87 @@
 ***
 ## **Subsistemas y Casos de uso**
 
-### **1. Información y planeación de rutas**
+### **1. Información y planeación de rutas** ``<<kernel>>``
 
 _La presentación de información de rutas para ciclistas es el servicio base para conseguir nuevos usuarios_
 
-  + **Buscar ruta más corta dado un punto de origen y uno de destino**
+  + **Buscar ruta más corta dado un punto de origen y uno de destino** ``<<kernel>>``
     + Encontrar la ruta más corta usando todas las vías disponibles, tanto ciclorrutas como calles y avenidas
 
-  + **Buscar ruta más segura dado un punto de origen y uno de destino**
+  + **Buscar ruta más segura dado un punto de origen y uno de destino** ``<<kernel>>``
     + Encontrar la ruta más corta usando solamente ciclorrutas (si es posible) y evitando zonas peligrosas
 
-  + **Visualizar ubicación actual del ciclista**
+  + **Visualizar ubicación actual del ciclista** ``<<kernel>>``
     + Ubicar al ciclista en el mapa de la ciudad
 
-  + **Visualizar zonas peligrosas por accidentalidad y robos**
+  + **Visualizar zonas peligrosas por accidentalidad y robos** ``<<kernel>>``
     + Mostrar en el mapa lugares donde los demás usuarios han reportado eventos de inseguridad o mala infraestructura
 
-  + **Visualizar centros de servicio**
+  + **Visualizar centros de servicio** ``<<kernel>>``
     + Mostrar en el mapa el lugar donde se encuentran lugares como montallantas, talleres, tiendas de accesorios para bicicletas. Resaltar los centros de servicio de acuerdo a la ubicación del ciclista y su cercanía con la ruta actual
 
-  + **Consultar eventos registrados por otros usuarios**
+  + **Consultar eventos registrados por otros usuarios** ``<<kernel>>``
     + Mostrar en el mapa lugares donde se presenten situaciones como hueco y desniveles en la vía, accidentalidad, peligro. También mostrar eventos climáticos.
 
-  + **Registrar evento**
+  + **Registrar evento** ``<<opcional>>``
     + Reportar una ubicación con un evento de interés para los ciclistas, como los mencionados en el CU anterior. Sólo disponible para usuarios registrados.
 
 + **Diagrama**
 
 ![](https://docs.google.com/drawings/d/159xhX8VcWkLw_K2pplouBMLbKS7yKjNp6GvYOSIjewg/pub?w=960&h=720)
 ***
-### **2. Directorio de servicios**
+### **2. Directorio de servicios** ``<<kernel>>``
 
 _Este módulo permite la centralización de los servicios de interés para los ciclistas, y la solicitud de los mismos_
 
-  + **Solicitar servicio**
+  + **Solicitar servicio** ``<<opcional>>``
     + Un ciclista puede solicitar un servicio de un proveedor (eg. despinchado de llanta, emergencia médica).       
     + Requiere que el proveedor se encuentre activo en la plataforma.
 
-  + **Visualizar servicio** 
+  + **Visualizar servicio** ``<<opcional>>``
     + Un ciclista puede visualizar el detalle de un servicio prestado por un proveedor. 
     + Incluye descripción del servicio, proveedor, horario de atención, ubicación, y precio.
 
-  + **Buscar servicio**
+  + **Buscar servicio** ``<<opcional>>``
     + Un ciclista puede buscar un servicio dado un criterio de búsqueda. Así, se debe especificar el servicio requerido, y de manera opcional el proveedor de preferencia, y la ubicación.
 
-  + **Listar servicios**
+  + **Listar servicios** ``<<opcional>>``
     + Un ciclista puede listar todos los servicios ofrecidos por la plataforma. Se hace el ordenamiento por servicio, con posibilidad de organizar los elementos por ubicación del proveedor respecto a la ubicación del ciclista.
 
-  + **Registrar**
+  + **Registrar** ``<<kernel>>``
     + El proveedor debe registrarse previamente en la plataforma para exponer sus servicios. Debe ingresar nombre del proveedor, categoría de servicio, descripción del servicio, horario de atención, ubicación, y precio.
 
-  + **Iniciar sesión**
+  + **Iniciar sesión** ``<<kernel>>``
     + El proveedor puede iniciar sesión en la plataforma para prestar sus servicios a la comunidad de ciclistas.
 
-  + **Aceptar solicitud**
+  + **Aceptar solicitud** ``<<kernel>>``
     + Un proveedor puede aceptar la solicitud efectuada por un ciclista. Debe hacer el trámite respectivo en su negocio.
 
 + **Diagrama**
 
 ![](https://docs.google.com/drawings/d/1tdXghTMs31ytIdk7ZGvc0_oB4ZhA6tT9Ato6pqQMWHU/pub?w=960&h=720)
 ***
-### **3. Perfil de usuario**
+### **3. Perfil de usuario** ``<<kernel>>``
 
   _El perfil de usuario es de vital importancia dentro de la aplicación, para poder realizar un seguimiento de las actividades de cada individuo, que son de interés a los proveedores de servicios_
 
-  + **Registrar**
+  + **Registrar** ``<<kernel>>``
     + Sin importar el tipo de usuario - ciclista ó proveedor - debe registrar un perfil en la plataforma. Es la forma como TISobreRuedas podrá obtener información de sus usuarios y de cómo ellos se desempeñan en cuanto a recorridos o promocionandose (proveedores de servicios)
 
-  + **Iniciar sesión**
+  + **Iniciar sesión** ``<<kernel>>``
     + Es la forma con la cual el usuario puede acceder desde diferentes dispositivos, asociar su perfil y acceder a los servicios exclusivos para usuarios registrados.
 
-  + **Registrar contacto de emergencia**
+  + **Visualizar información de perfil** ``<<kernel>>``
+    + Cada usuario tendrá acceso a editar su perfil y a visualizar información de otros perfiles, como nombre y tipo de usuario.
+
+  + **Registrar contacto de emergencia** ``<<optional>>``
     + En está funcionalidad se quiere dar la opción de comunicar algún tipo de anomalía a un contacto escogido por el mismo usuario
 
-  + **Llamar a contacto de emergencia**
+  + **Llamar a contacto de emergencia** ``<<optional>>``
     + Al tener algún tipo de percance el usuario podrá realizar una llamada con un boton sin marcar ningún número.
 
-  + **Actualizar experiencia de usuario (basado en aportes a la plataforma, continuidad de uso, creación de eventos, y distancias recorridas)**
+  + **Actualizar experiencia de usuario (basado en aportes a la plataforma, continuidad de uso, creación de eventos, y distancias recorridas)** ``<<optional>>``
     + Con base en los datos que los usuarios aportan a la plataforma se irán recomendando que tipo de cosas los usuarios podrían dar información sobre eventos cerca de la zona sobre la cual transita o descuentos de tiendas que estén cerca.
-
-  + **Visualizar información de perfil**
-    + Cada usuario tendrá acceso a editar su perfil y a visualizar información de otros perfiles, como nombre y tipo de usuario.
 
 + **Diagrama**
 
