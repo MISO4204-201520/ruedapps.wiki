@@ -120,7 +120,7 @@ _Considerado como un servicio que depende de la movilidad, el servicio de recogi
 
 + **Diagrama**
 
-![](https://docs.google.com/drawings/d/11CR8KsoLkqml2knQWDppg71bD6TFEMZ75B_7JJyqgVc/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/15lHl-Jutm2W27TOPm7YTf2KQ-LJR-j4Puw_ODMpbOvk/pub?w=960&h=720)
 ***
 ### **5. Planeación de desplazamientos grupales**
 
