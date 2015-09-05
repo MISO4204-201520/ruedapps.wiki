@@ -39,7 +39,7 @@ _Este módulo permite la centralización de los servicios de interés para los c
 ### **2. Perfil \<\<kernel\>\>**
 _La parte social consta del registro e inclusión de usuario sin importar que sean ciclistas o proveedores de servicios. Al acceder individualmente a sus perfiles los usuarios tienen acceso a funcionalidades._
 
-![](https://docs.google.com/drawings/d/1QQybBIt08Mwju9D-apjJ92VVv9cJQHlOq4GXpAssx0M/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1K9QUudMBF1WBaI1k02ihFoIIIilqjlKZ-VJwy4pbjSw/pub?w=960&h=720)
 
  + **Registrar \<\<kernel\>\>**: sin importar el tipo de usuario (ciclista o proveedor) debe registrar un perfil en la plataforma que incluye como mínimo un correo electrónico y una contraseña.
 
