@@ -122,7 +122,7 @@ _Considerado como un servicio que depende de la movilidad, el servicio de recogi
 
 ![](https://docs.google.com/drawings/d/15lHl-Jutm2W27TOPm7YTf2KQ-LJR-j4Puw_ODMpbOvk/pub?w=960&h=720)
 ***
-### **5. Planeación de desplazamientos grupales** ``<<optional>>``
+### **5. Planeación de desplazamientos grupales** ``<<kernel>>``
 
 _Este módulo permite la administración de las actividades de desplazamientos grupales entre los usuarios ciclistas de la aplicación._
 
