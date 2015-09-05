@@ -105,7 +105,7 @@ _Se encarga de de toda la administración individual de los registros en varios 
 ### **6. Desplazamiento Grupal \<\<optional\>\>**
 _Área encargada de administrar eventos relacionados con varios usuarios, desde su creación hasta la modificación._
 
-![](https://docs.google.com/drawings/d/1tXGTaGhWMsuj4aD-orSIIR_3fdWj-zP8a7vFKXzk60M/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1Pr1nZt96UNzs8X4Or49Aws4jJrfo7OX9qARDXkYQrZo/pub?w=960&h=720)
 
  + **Crear evento de desplazamiento en grupo \<\<kernel\>\>**: crea evento de desplazamiento en grupo con información de frecuencia, hora de salida, y puntos de origen y destino.
 
