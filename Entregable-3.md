@@ -183,11 +183,11 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
 
 ## **Diagrama de Componentes**
 
-![](https://docs.google.com/drawings/d/1Ff7DeyNqd1uPqTKrhHQiHAU89ZliW0jc1TUAQv2Z-5o/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1q4f_j4w9fIEsGa1z6NI9eP_tMUJ0KvXE2udKuq49Drc/pub?w=959&h=506)
 
 ## **Diagrama de Despliegue**
 
-![](https://docs.google.com/drawings/d/1F4pdm0JnFsg01qC4K0GaLLIaaaETxPUoGsJ9aRGO4F0/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1a63E0PXKl4WV--kMzSSArHZFJxMdzaMIjCuY00_iiuE/pub?w=960&h=720)
 
 ***
 <table>
