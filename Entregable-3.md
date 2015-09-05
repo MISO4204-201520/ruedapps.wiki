@@ -186,8 +186,9 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
 ![](https://docs.google.com/drawings/d/1a63E0PXKl4WV--kMzSSArHZFJxMdzaMIjCuY00_iiuE/pub?w=960&h=720)
 
 ***
+
 <table>
-   <tbody>
+   <theader>
       <tr>
          <td>
             SUBSISTEMAS & CASOS DE USO
@@ -198,17 +199,23 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          <td>
             PRESTADOR DE SERVICIOS
          </td>
+         <td>
+            SISTEMA
+         </td>
       </tr>
       <tr>
-         <td colspan="3">
+         <td colspan="4">
             INFORMACIÓN Y PLANEACIÓN DE RUTAS
          </td>
       </tr>
+   </theader>
+   <tbody>
       <tr>
          <td>
             Buscar ruta más corta
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -217,12 +224,14 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Ver ubicación actual
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -231,12 +240,14 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Ver centros de servicio
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -245,6 +256,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -252,42 +264,55 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
-         <td colspan="3">
+         <td colspan="4">
             PLANEACIÓN DE DESPLAZAMIENTOS GRUPALES
          </td>
       </tr>
       <tr>
          <td>
-            Crear evento grupal de desplazamiento
+            Crear evento de desplazamiento grupal
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
          <td>
-            Registrar / retirar  usuario a evento de desplazamiento
+            Registrar / retirar usuario
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
          <td>
-            Aceptar/rechazar asistencia a evento de desplazamiento en grupo
+            Aceptar/rechazar asistencia a evento
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
          <td>
-            Crear recordatorio de evento de desplazamiento en grupo
+            Crear recordatorio de evento
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
-         <td colspan="3">
+         <td>
+            Enviar recordatorio de evento 
+         </td>
+         <td align="center"></td>
+         <td align="center"></td>
+         <td align="center">√</td>
+      </tr>
+      <tr>
+         <td colspan="4">
             PERFIL DE USUARIOS
          </td>
       </tr>
@@ -297,12 +322,14 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center">√</td>
          <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Visualizar información de perfil
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -311,12 +338,14 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center">√</td>
          <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Registrar a contacto de emergencia
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -325,6 +354,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -332,9 +362,10 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center">√</td>
          <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
-         <td colspan="3">
+         <td colspan="4">
            DIRECTORIO DE SERVICIOS
          </td>
       </tr>
@@ -344,12 +375,14 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Visualizar servicio
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -358,12 +391,14 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Listar servicios
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -372,9 +407,10 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center"></td>
          <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
-         <td colspan="3">
+         <td colspan="4">
             SERVICIO DE RECOGIDA
          </td>
       </tr>
@@ -384,12 +420,14 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Calificar servicio
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -398,6 +436,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center"></td>
          <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -405,6 +444,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
          <td align="center"></td>
          <td align="center">√</td>
+         <td align="center"></td>
       </tr>
    </tbody>
 </table>
