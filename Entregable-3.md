@@ -211,7 +211,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
    <tbody>
       <tr>
          <td colspan="4">
-           DIRECTORIO DE SERVICIOS
+            DIRECTORIO DE SERVICIOS
          </td>
       </tr>
       <tr>
