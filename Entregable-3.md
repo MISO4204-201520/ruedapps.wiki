@@ -36,8 +36,6 @@ _Este módulo permite la centralización de los servicios de interés para los c
  + **Visualizar zonas peligrosas por accidentalidad y robos**: mostrar en el mapa lugares donde los demás usuarios han reportado eventos de inseguridad o mala 
 
  + **Solicitar servicio de un proveedor (eg. emergencia médica, despinchado de llanta) \<\<optional\>\>**: el ciclista toma la decisión de contactar al proveedor pidiendo el servicio; se requiere que el proveedor esté activo.
- 
- + **Solicitar servicio de un proveedor (eg. emergencia médica, despinchado de llanta) \<\<optional\>\>**: el ciclista toma la decisión de contactar al proveedor pidiendo el servicio; se requiere que el proveedor esté activo.
 
 
 ### **2. Perfil \<\<kernel\>\>**
