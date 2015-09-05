@@ -169,7 +169,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>         
+         <td align="center"></td>         
       </tr>
       <tr>
          <td>
@@ -177,7 +177,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -185,7 +185,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -193,7 +193,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -201,7 +201,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -209,7 +209,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -217,7 +217,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td colspan="4">
@@ -230,7 +230,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -238,7 +238,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -246,7 +246,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -267,7 +267,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center">√</td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -275,7 +275,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -283,7 +283,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center">√</td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -291,7 +291,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -299,7 +299,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -307,7 +307,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center">√</td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td colspan="4">
@@ -320,7 +320,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -328,7 +328,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -336,7 +336,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -344,7 +344,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -352,7 +352,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center"></td>
          <td align="center">√</td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td colspan="4">
@@ -365,7 +365,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -373,7 +373,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -381,7 +381,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center"></td>
          <td align="center">√</td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -389,7 +389,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center">√</td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -397,7 +397,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center"></td>
          <td align="center">√</td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -405,7 +405,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center"></td>
          <td align="center">√</td>
-         <td align="center">√</td>
+         <td align="center"></td>
       </tr>
    </tbody>
 </table>
