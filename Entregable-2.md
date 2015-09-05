@@ -140,7 +140,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
 
 + **Diagrama**
 
-![](https://docs.google.com/drawings/d/1qKnj21FXNAPmBmCgEA_X6JDAoUwRnTM18gbI2-2z13o/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1cYDLOCnegCMLnBV0Ao8jYJ4c6seMJXRSLMjhUeo0UIw/pub?w=960&h=720)
 ***
 <table>
    <tbody>
