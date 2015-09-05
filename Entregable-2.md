@@ -94,7 +94,7 @@ _Este módulo permite la centralización de los servicios de interés para los c
 
 + **Diagrama**
 
-![](https://docs.google.com/drawings/d/1eOWrSGUs8uJ5cNj-uKvNT2l0hPvu0-rbnNR3WQvAWtM/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1xeQK5jPwkgAJ3wjnFDqC8aWAkWdvSRo34TBjeUvhYXs/pub?w=960&h=720)
 ***
 ### **4. Servicio de recogida**
 
