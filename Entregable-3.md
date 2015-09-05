@@ -157,6 +157,8 @@ _Este componente permite integrar las aplicaciones con información de usuario d
 ### **9. Configurador de bicicletas ``<<optional>>``**
 _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalmente, es el medio por el cual un prestador de servicio puede monetizar._
 
+![](https://docs.google.com/drawings/d/1lNFBseX2Mkf3o4lfZKkL8WtePsQR_1Y0w-DfKzwPkdQ/pub?w=960&h=720)
+
  + **Definir categorías de componentes de bicicleta ``<<kernel>>``**: Como ejemplo; partes de bicicleta, adiciones, como faros y insumos personales como casco.
 
  + **Seleccionar producto ``<<kernel>>``**: El ciclista tendrá la opción de seleccionar piezas por separado o un producto total.
@@ -189,24 +191,24 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
 
 # **Relación de casos de uso con actores**
 
-<table>
-   <thead>
+<table border = 1>
+   <theader>
       <tr>
-         <th>
+         <td>
             SUBSISTEMAS & CASOS DE USO
-         </th>
-         <th>
+         </td>
+         <td>
             CICLISTA
-         </th>
-         <th>
+         </td>
+         <td>
             PRESTADOR DE SERVICIOS
-         </th>
-         <th>
+         </td>
+         <td>
             SISTEMA
-         </th>
+         </td>
       </tr>
-   </thead>
-   <tbody>   
+   </theader>
+   <tbody>
       <tr>
          <td colspan="4">
            DIRECTORIO DE SERVICIOS
@@ -216,8 +218,8 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          <td>
             Registrar categorías de servicios
          </td>
-         <td align="center">√</td>
          <td align="center"></td>
+         <td align="center">√</td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -253,6 +255,14 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          <td align="center"></td>
       </tr>
       <tr>
+         <td>
+            Calificar servicio
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
          <td colspan="4">
             PERFIL
          </td>
@@ -270,7 +280,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
             Iniciar sesión
          </td>
          <td align="center">√</td>
-         <td align="center"></td>
+         <td align="center">√</td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -283,10 +293,18 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td>
+            Editar información del perfil de usuario
+         </td>
+         <td align="center">√</td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
             Actualizar experiencia de usuario
          </td>
          <td align="center">√</td>
-         <td align="center"></td>
+         <td align="center">√</td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -294,7 +312,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
             Visualizar información de perfil
          </td>
          <td align="center">√</td>
-         <td align="center"></td>
+         <td align="center">√</td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -352,7 +370,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
             Enviar mensaje a un usuario
          </td>
          <td align="center">√</td>
-         <td align="center"></td>
+         <td align="center">√</td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -360,7 +378,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
             Recibir mensaje de un usuario
          </td>
          <td align="center">√</td>
-         <td align="center"></td>
+         <td align="center">√</td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -385,8 +403,48 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
          </td>
       </tr>
       <tr>
+         <td>
+            Almacenar información de viaje
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Visualizar listado de viajes del historial
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Visualizar detalle de un viaje del historial
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Eliminar uno o varios viajes del listado
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Generar reporte
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
          <td colspan="4">
-            PLANEACIÓN DE DESPLAZAMIENTOS GRUPALES
+            DESPLAZAMIENTO GRUPAL
          </td>
       </tr>
       <tr>
@@ -399,7 +457,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td>
-            Registrar / retirar usuario
+            Editar evento de desplazamiento en grupo
          </td>
          <td align="center">√</td>
          <td align="center"></td>
@@ -407,7 +465,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td>
-            Aceptar/rechazar asistencia a evento
+            Eliminar evento de desplazamiento en grupo
          </td>
          <td align="center">√</td>
          <td align="center"></td>
@@ -415,7 +473,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td>
-            Crear recordatorio de evento
+            Agregar usuario existente a evento
          </td>
          <td align="center">√</td>
          <td align="center"></td>
@@ -423,36 +481,44 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td>
-            Enviar recordatorio de evento 
+            Eliminar usuario de evento 
          </td>
+         <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Aceptar asistencia al evento
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Rechazar asistencia al evento
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Generar recordatorio de evento de desplazamiento en grupo 
+         </td>
+         <td align="center">√</td>
          <td align="center"></td>
          <td align="center">√</td>
-      </tr>   
+      </tr>
       <tr>
          <td colspan="4">
-            SERVICIO DE RECOGIDA
+            ALQUILER DE BICICLETAS
          </td>
       </tr>
       <tr>
          <td>
-            Solicitar servicio
-         </td>
-         <td align="center">√</td>
-         <td align="center"></td>
-         <td align="center"></td>
-      </tr>
-      <tr>
-         <td>
-            Calificar servicio
-         </td>
-         <td align="center">√</td>
-         <td align="center"></td>
-         <td align="center"></td>
-      </tr>
-      <tr>
-         <td>
-            Aceptar servicio
+            Registrar
          </td>
          <td align="center"></td>
          <td align="center">√</td>
@@ -460,7 +526,105 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td>
-            Cambiar servicio
+            Visualizar ubicación de proveedores
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Visualizar información del proveedor
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Registrar alquiler de bicicleta
+         </td>
+         <td align="center"></td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Registrar entrega de bicicleta 
+         </td>
+         <td align="center"></td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Visualizar información de la bicicleta 
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td colspan="4">
+            INTEGRACIÓN CON REDES SOCIALES
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Sincronizar información de perfil con cuenta de red social 
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Publicar eventos por la red social
+         </td>
+         <td align="center">√</td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td colspan="4">
+            CONFIGURADOR DE BICICLETAS
+         </td>
+      </tr>
+      <tr>
+         <td>
+            Definir categorías de componentes de bicicleta
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Seleccionar producto
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Registrar producto
+         </td>
+         <td align="center"></td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Pagar producto online
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Registrar envío de producto
          </td>
          <td align="center"></td>
          <td align="center">√</td>
