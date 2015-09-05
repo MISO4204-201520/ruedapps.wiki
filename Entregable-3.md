@@ -89,7 +89,7 @@ Módulo encargado de establecer una comunicación por chat entre uno o varios us
 ### **5. Historial de Viajes \<\<optional\>\>**
 _Se encarga de de toda la administración individual de los registros en varios aspectos._
 
-![](https://docs.google.com/drawings/d/1VOmjcEvh_xfnzZ0lVWrI7FMfUxFIP-5_nf8povk2lvg/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1hyf7A39RxfOngTMiTkT21I9DXKEPKPztUjyRYyBzF04/pub?w=960&h=720)
 
  + **Almacenar información de viaje \<\<kernel\>\>**: almacena viaje en el historial con información punto de origen, punto de destino, distancia, tiempo, paradas, calorías, clima
 
