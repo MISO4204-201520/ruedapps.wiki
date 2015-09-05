@@ -139,7 +139,7 @@ _Área encargada de administrar eventos relacionados con varios usuarios, desde 
  + **Registrar alquiler de bicicleta \<\<kernel\>\>**: El proveedor alquilará únicamente a aquellos usuarios que estén registrados en la plataforma.
 
 
- + **Registrar entrega de bicicleta\<\<kernel\>\>**: permite eliminar un usuario registrado previamente en el evento.
+ + **Registrar entrega de bicicleta \<\<kernel\>\>**: permite eliminar un usuario registrado previamente en el evento.
 
  + **Visualizar información de la bicicleta \<\<kernel\>\>**: El ciclista verá las opciones de la bicicletas que hay en el local.
 
