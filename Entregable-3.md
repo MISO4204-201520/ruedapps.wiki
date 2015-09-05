@@ -59,7 +59,7 @@ _La parte social consta del registro e inclusión de usuario sin importar que se
 ### **3. Planeación de Rutas \<\<kernel\>\>**
 _El usuario es capaz de ir de A a B utilizando una ruta recomendada por la aplicación._
 
-![](https://docs.google.com/drawings/d/1EP8e74ycXDkVI8bpbTCkIB53h7pwE_CCS0APVzZGcC4/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1epBK57Orkz-htWxpGh5TZ4pZegIUH3mU3mNMshEcJ9E/pub?w=960&h=720)
 
  + **Calcular ruta más corta dado un punto de origen y uno de destino \<\<kernel\>\>**: calcula la ruta más corta usando todas las vías disponibles, tanto ciclorrutas como calles y avenidas.
 
