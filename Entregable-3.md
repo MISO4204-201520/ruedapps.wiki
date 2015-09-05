@@ -195,23 +195,23 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
    <theader>
       <tr>
          <td>
-            SUBSISTEMAS & CASOS DE USO
+            <b>SUBSISTEMAS & CASOS DE USO</b>
          </td>
          <td>
-            CICLISTA
+            <b>CICLISTA</b>
          </td>
          <td>
-            PRESTADOR DE SERVICIOS
+            <b>PRESTADOR DE SERVICIOS</b>
          </td>
          <td>
-            SISTEMA
+            <b>SISTEMA</b>
          </td>
       </tr>
    </theader>
    <tbody>
       <tr>
          <td colspan="4">
-            DIRECTORIO DE SERVICIOS
+            <b>DIRECTORIO DE SERVICIOS</b>
          </td>
       </tr>
       <tr>
@@ -264,7 +264,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td colspan="4">
-            PERFIL
+            <b>PERFIL</b>
          </td>
       </tr>
       <tr>
@@ -317,7 +317,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td colspan="4">
-            PLANEACIÓN DE RUTAS
+            <b>PLANEACIÓN DE RUTAS</b>
          </td>
       </tr>
       <tr>
@@ -362,7 +362,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td colspan="4">
-            COMUNICACIÓN
+            <b>COMUNICACIÓN</b>
          </td>
       </tr>
       <tr>
@@ -399,7 +399,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td colspan="4">
-            HISTORIAL DE VIAJES
+            <b>HISTORIAL DE VIAJES</b>
          </td>
       </tr>
       <tr>
@@ -444,7 +444,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td colspan="4">
-            DESPLAZAMIENTO GRUPAL
+            <b>DESPLAZAMIENTO GRUPAL</b>
          </td>
       </tr>
       <tr>
@@ -513,7 +513,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td colspan="4">
-            ALQUILER DE BICICLETAS
+            <b>ALQUILER DE BICICLETAS</b>
          </td>
       </tr>
       <tr>
@@ -566,7 +566,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td colspan="4">
-            INTEGRACIÓN CON REDES SOCIALES
+            <b>INTEGRACIÓN CON REDES SOCIALES</b>
          </td>
       </tr>
       <tr>
@@ -587,7 +587,7 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
       </tr>
       <tr>
          <td colspan="4">
-            CONFIGURADOR DE BICICLETAS
+            <b>CONFIGURADOR DE BICICLETAS</b>
          </td>
       </tr>
       <tr>
