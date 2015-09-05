@@ -119,7 +119,7 @@ _Área encargada de administrar eventos relacionados con varios usuarios, desde 
 
  + **Aceptar asistencia al evento \<\<kernel\>\>**: permite que un usuario invitado a un evento acepte la invitación al mismo para confirmar su asistencia.
 
- + **Rechazar asistencia al evento \<\<kernel\>\>**: permite que un usuario invitado a un evento rechace la invitación al mismo para confirmar su asistencia.
+ + **Rechazar asistencia al evento \<\<optional\>\>**: permite que un usuario invitado a un evento rechace la invitación al mismo para confirmar su asistencia.
 
  + **Generar recordatorio de evento de desplazamiento en grupo \<\<optional\>\>**: crea un recordatorio de asistencia a un evento de desplazamiento grupal
 
