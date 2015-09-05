@@ -57,7 +57,7 @@ _Este módulo permite la centralización de los servicios de interés para los c
   + **Listar servicios**
     + Un ciclista puede listar todos los servicios ofrecidos por la plataforma. Se hace el ordenamiento por servicio, con posibilidad de organizar los elementos por ubicación del proveedor respecto a la ubicación del ciclista.
 
-  + **Registrarse**
+  + **Registrar**
     + El proveedor debe registrarse previamente en la plataforma para exponer sus servicios. Debe ingresar nombre del proveedor, categoría de servicio, descripción del servicio, horario de atención, ubicación, y precio.
 
   + **Iniciar sesión**
@@ -74,7 +74,7 @@ _Este módulo permite la centralización de los servicios de interés para los c
 
   _El perfil de usuario es de vital importancia dentro de la aplicación, para poder realizar un seguimiento de las actividades de cada individuo, que son de interés a los proveedores de servicios_
 
-  + **Registrar usuario individual**
+  + **Registrar**
     + Sin importar el tipo de usuario - ciclista ó proveedor - debe registrar un perfil en la plataforma. Es la forma como TISobreRuedas podrá obtener información de sus usuarios y de cómo ellos se desempeñan en cuanto a recorridos o promocionandose (proveedores de servicios)
 
   + **Iniciar sesión**
@@ -106,7 +106,7 @@ _Considerado como un servicio que depende de la movilidad, el servicio de recogi
   + **Calificar servicio** 
     + Un ciclista puede calificar el servicio de recogida prestado por el proveedor después de llegar a su destino.
 
-  + **Registrarse**
+  + **Registrar**
     + El proveedor debe registrarse previamente en la plataforma para exponer sus servicios. Registra nombre de la persona, placas del carro, y modelo del carro.
 
   + **Iniciar sesión** 
@@ -129,7 +129,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
   + **Crear evento grupal de desplazamiento**
     + Permite crear un evento asociado a una actividad de desplazamiento grupal, para esto el actor ingresa al sistema selecciona la opción crear evento grupal, ingresa la información de fecha y hora inicio, punto de destino, puntos de origen y usuarios invitados al evento. Una vez ingresados los datos requeridos el actor selecciona “Crear Evento”, el evento es creado en el sistema y se envía una notificación a los usuarios invitados.
 
-  + **Registrar / retirar  usuario a evento de desplazamiento en grupo**
+  + **Registrar/retirar usuario a evento de desplazamiento en grupo**
     + Permite al actor registrarse o retirarse de un evento de desplazamiento grupal, para esto el actor ingresa al sistema, selecciona la opción de eventos grupales, el sistema muestra la lista de eventos disponibles para registrarse / retirarse, el actor selecciona el evento, se muestran los detalle del evento seleccionado, si el usuario ya se encuentra registrado aparece la opción de retiro de lo contrario aparece la opción de registro, el actor selecciona la opción disponible.
 
   + **Aceptar/rechazar asistencia a evento de desplazamiento en grupo**
@@ -154,52 +154,61 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          <td>
             PRESTADOR DE SERVICIOS
          </td>
+         <td>
+            SISTEMA
+         </td>
       </tr>
       <tr>
-         <td colspan="3">
+         <td colspan="4">
             INFORMACIÓN Y PLANEACIÓN DE RUTAS
          </td>
       </tr>
       <tr>
          <td>
-            Buscar ruta más corta
+            Buscar ruta más corta dado un punto de origen y uno de destino
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>         
+      </tr>
+      <tr>
+         <td>
+            Buscar ruta más segura dado un punto de origen y uno de destino
+         </td>
+         <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
          <td>
-            Buscar ruta más segura
+            Visualizar ubicación actual del ciclista
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
          <td>
-            Ver ubicación actual
+            Visualizar zonas peligrosas por accidentalidad y robos
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
          <td>
-            Ver zonas peligrosas
+            Visualizar centros de servicio
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
          <td>
-            Ver centros de servicio
+            Consultar eventos registrados por otros usuarios
          </td>
          <td align="center">√</td>
          <td align="center"></td>
-      </tr>
-      <tr>
-         <td>
-            Consultar eventos reportados
-         </td>
-         <td align="center">√</td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -208,9 +217,10 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
-         <td colspan="3">
+         <td colspan="4">
             PLANEACIÓN DE DESPLAZAMIENTOS GRUPALES
          </td>
       </tr>
@@ -220,12 +230,14 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
-            Registrar / retirar  usuario a evento de desplazamiento
+            Registrar/retirar usuario a evento de desplazamiento en grupo
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -234,6 +246,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -241,24 +254,27 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
-         <td colspan="3">
+         <td colspan="4">
             PERFIL DE USUARIOS
          </td>
       </tr>
       <tr>
          <td>
-            Registrar usuario individualmente
+            Registrar
          </td>
          <td align="center">√</td>
          <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Visualizar información de perfil
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -267,12 +283,14 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Registrar a contacto de emergencia
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -281,6 +299,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -288,9 +307,10 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
-         <td colspan="3">
+         <td colspan="4">
            DIRECTORIO DE SERVICIOS
          </td>
       </tr>
@@ -300,12 +320,14 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Visualizar servicio
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -314,12 +336,14 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Listar servicios
          </td>
          <td align="center">√</td>
+         <td align="center"></td>
          <td align="center"></td>
       </tr>
       <tr>
@@ -328,9 +352,10 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center"></td>
          <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
-         <td colspan="3">
+         <td colspan="4">
             SERVICIO DE RECOGIDA
          </td>
       </tr>
@@ -340,11 +365,29 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center">√</td>
          <td align="center"></td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
             Calificar servicio
          </td>
+         <td align="center">√</td>
+         <td align="center"></td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Registar
+         </td>
+         <td align="center"></td>
+         <td align="center">√</td>
+         <td align="center"></td>
+      </tr>
+      <tr>
+         <td>
+            Iniciar sesión   
+         </td>
+         <td align="center">√</td>
          <td align="center">√</td>
          <td align="center"></td>
       </tr>
@@ -354,6 +397,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center"></td>
          <td align="center">√</td>
+         <td align="center"></td>
       </tr>
       <tr>
          <td>
@@ -361,6 +405,7 @@ _Este módulo permite la administración de las actividades de desplazamientos g
          </td>
          <td align="center"></td>
          <td align="center">√</td>
+         <td align="center"></td>
       </tr>
    </tbody>
 </table>
