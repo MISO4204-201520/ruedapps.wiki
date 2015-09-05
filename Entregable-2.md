@@ -68,7 +68,7 @@ _Este módulo permite la centralización de los servicios de interés para los c
 
 + **Diagrama**
 
-![](https://docs.google.com/drawings/d/14N10BkY4Bp4BV-osc8MhU10znNKO_-BpRUiQDqIPpg8/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1tdXghTMs31ytIdk7ZGvc0_oB4ZhA6tT9Ato6pqQMWHU/pub?w=960&h=720)
 ***
 ### **3. Perfil de usuario**
 
