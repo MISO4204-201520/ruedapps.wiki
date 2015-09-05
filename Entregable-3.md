@@ -183,23 +183,25 @@ _Un usuario será capaz de configurar una bicicleta según su gusto. Adicionalme
 
 ***
 
+# **Relación de casos de uso con actores**
+
 <table>
-   <theader>
+   <thead>
       <tr>
-         <td>
+         <th>
             SUBSISTEMAS & CASOS DE USO
-         </td>
-         <td>
+         </th>
+         <th>
             CICLISTA
-         </td>
-         <td>
+         </th>
+         <th>
             PRESTADOR DE SERVICIOS
-         </td>
-         <td>
+         </th>
+         <th>
             SISTEMA
-         </td>
+         </th>
       </tr>
-   </theader>
+   </thead>
    <tbody>   
       <tr>
          <td colspan="4">
