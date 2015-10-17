@@ -8,7 +8,7 @@
 ***
 # **Diagramas de Software actualizados (características comunes)**
 
-## **Diagrama de Clases**
+## **Diagrama de Clases (modelo de dominio)**
 
 ![](https://docs.google.com/drawings/d/1pNOzqMZcTAqH7Z8ly5hjXXz2YdtT3PQPjiTMCk3P1o4/pub?w=961&h=680)
 
@@ -67,19 +67,33 @@
 ***
 # **Estrategia de Despliegue**
 
-## **Cliente**
+## **Distribución de componentes**
 
-Layout: Bootstrap
+La arquitectura del sistema Ruedapps se basa en el patrón MVC (Modelo-Vista-Controlador). En la vista de componentes se puede ver que las vistas y parte de los controladores están en un paquete independiente al del modelo, que por su parte también tiene unos controladores asociados. Y en la vista de despliegue se muestra que el primer paquete se desplegará en el cliente (aplicación Web y móvil), mientras que el segundo estará en el servidor de aplicaciones. 
 
-Vistas: AngularJS
+Con esto se busca distribuir la ejecución del sistema entre el cliente y el servidor, de acuerdo a las capacidades de procesamiento y almacenamiento de cada uno. También se quiere controlar la cantidad de información que viaja entre el cliente y el servidor, teniendo en cuenta las limitaciones de ancho de banda que un dispositivo móvil suele tener.
 
-## **Servidor**
+## **Decisiones de tecnología - cliente**
 
-Controladores: Play Framework
+**Layout: Bootstrap**   
+Elegido para construir páginas Web que se puedan adaptar a la pantalla del dispositivo que las presenta (PC, celular o tableta), a partir de controles y hojas de estilo estandarizadas.
 
-Modelos: Modelo de dominio 
+**Vistas: AngularJS**   
+Se usa para organizar la programación a nivel de cliente. Permite definir controladores que responden a los eventos en las páginas Web y se comunican con el servidor de aplicaciones por medio de operaciones estándar HTTP, usando JSON para enviar y recibir los datos asociados a las operaciones.
 
-Persistencia: JPA con BD SQLite
+**Mapas: Google Maps**   
+> Pendiente explicar por qué se eligió
+
+## **Decisiones de tecnología - servidor**
+
+**Controladores: Play Framework**   
+Basado en Java y Scala, esta plataforma se usa para construir aplicaciones Web de manera rápida y eficiente, evitando el código rutinario y repetitivo propio de la plataforma JEE. Se adapta bien al patrón MVC, y en Ruedapps se usa para implementar los controladores de servidor que interactúan con los controladores de cliente de AngularJS.
+
+**Modelos: Modelo de dominio basado en JPA**   
+Se construyó un conjunto de clases que representan la información manejada por el sistema, incluyendo métodos que representan operaciones básicas del modelo, como comprobar y cifrar la contraseña. Se usaron anotaciones de JPA (Java Persistence API) para indicar cómo se debía guardar la información del modelo en un repositorio de datos relacional.
+
+**Persistencia: ORM EBean con base de datos SQLite**   
+Para almacenar el modelo en el disco, se usó el componente ORM (Object Relational Mapping) provisto por Play Framework, llamado EBean. Es más sencillo de configurar y operar que Hibernate. Y el motor de base de datos usado es SQLLite, que se basa en archivos y por ello es fácil de utilizar, transportar y mantener.
 
 ***
 # **Implementación de variabilidad (pendiente)**
