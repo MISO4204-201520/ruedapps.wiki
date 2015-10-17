@@ -1,22 +1,22 @@
 ***
 # **Árbol de variabilidad**
 
-![](https://docs.google.com/drawings/d/1a63E0PXKl4WV--kMzSSArHZFJxMdzaMIjCuY00_iiuE/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/XXX/pub?w=960&h=720)
 
 ***
 # **Diagramas de Software actualizados (características comunes)**
 
 ## **Diagrama de Clases**
 
-![](https://docs.google.com/drawings/d/1QTfufFzUvqD7x96wRIhVnykq8T0dMKlepwIIdslYI18/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1pNOzqMZcTAqH7Z8ly5hjXXz2YdtT3PQPjiTMCk3P1o4/pub?w=961&h=680)
 
 ## **Diagrama de Componentes**
 
-![](https://docs.google.com/drawings/d/1q4f_j4w9fIEsGa1z6NI9eP_tMUJ0KvXE2udKuq49Drc/pub?w=959&h=506)
+![](https://docs.google.com/drawings/d/1wFz09blWuT4yebC0AvsXf7GK5XpeuvzB7vByqwc33r4/pub?w=952&h=488)
 
 ## **Diagrama de Despliegue**
 
-![](https://docs.google.com/drawings/d/1a63E0PXKl4WV--kMzSSArHZFJxMdzaMIjCuY00_iiuE/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1C7AK9PErFI3BbvtUr3IahsQ-k43Yq_1yofdZr-a6rKA/pub?w=769&h=515)
 
 ***
 # **Estrategia de Despliegue**
