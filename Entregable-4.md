@@ -1,6 +1,8 @@
 ***
 # **Árbol de variabilidad**
 
+> Pendiente subir árbol actualizado
+
 ![](https://docs.google.com/drawings/d/XXX/pub?w=960&h=720)
 
 ***
@@ -31,6 +33,8 @@
 * ``void desconectar()``
 * ``void enviarMensaje(string remitente, string destinatario, string texto)``
 
+> Pendiente documentar interfaz Angular directorio de servicios
+
 ### **Interfaces Negocio**
 
 #### **PerfilKernelController**
@@ -54,6 +58,8 @@
 * ``Result MensajePost(MensajeDTO postForm)``
 * ``WebSocket<JsonNode> MensajeSocket(JsonNode node)``
 
+> Pendiente documentar interfaz directorio de servicios
+
 ## **Diagrama de Despliegue**
 
 ![](https://docs.google.com/drawings/d/1C7AK9PErFI3BbvtUr3IahsQ-k43Yq_1yofdZr-a6rKA/pub?w=769&h=515)
@@ -76,15 +82,15 @@ Modelos: Modelo de dominio
 Persistencia: JPA con BD SQLite
 
 ***
-# **Implementación de variabilidad**
+# **Implementación de variabilidad (pendiente)**
 
-## **Redes sociales**
+## **Escenario**
 
 Estrategia: XXXX
 
 Justificación: YYY
 
-## **Seguridad**
+## **Otro escenario**
 
 Estrategia: XXXX
 
