@@ -96,7 +96,7 @@ Se construyó un conjunto de clases que representan la información manejada por
 Para almacenar el modelo en el disco, se usó el componente ORM (Object Relational Mapping) provisto por Play Framework, llamado EBean. Es más sencillo de configurar y operar que Hibernate. Y el motor de base de datos usado es SQLLite, que se basa en archivos y por ello es fácil de utilizar, transportar y mantener.
 
 ***
-# **Implementación de variabilidad (pendiente)**
+# **Implementación de Variabilidad**
 
 ## **Condición sobre Constante o Variable**
 
