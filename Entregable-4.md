@@ -33,7 +33,12 @@
 * ``void desconectar()``
 * ``void enviarMensaje(string remitente, string destinatario, string texto)``
 
-> Pendiente documentar interfaz Angular directorio de servicios
+#### **directorioServiciosController**
+* ``void registrarCategoria(String nombre, String descripcion)``
+* ``categorias[] retornarCategorias()``
+* ``void seleccionarCategoria(long idCategoria)``
+* ``serviciosPorCategoria[] retornarServiciosPorCategoria(long idCategoria)``
+* ``void registrarServicio(String nombre, String descripcion, String horario, String precio, String telefono, boolean domicilios, long idCategoria)``
 
 ### **Interfaces Negocio**
 
@@ -58,7 +63,13 @@
 * ``Result MensajePost(MensajeDTO postForm)``
 * ``WebSocket<JsonNode> MensajeSocket(JsonNode node)``
 
-> Pendiente documentar interfaz directorio de servicios
+#### **DirectorioServiciosKernelController**
+* ``Result<List<Categoria>> retornarCategorias()``
+* ``Result<List<Servicio>> retornarServiciosPorCategoria(long idCategoria)``
+* ``Result registrarCategoria()``
+* ``Result registrarServicio(long idCategoria)``
+* ``Result editarServicio()``
+* ``Result eliminarServicio()``
 
 ## **Diagrama de Despliegue**
 
