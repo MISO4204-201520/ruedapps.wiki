@@ -98,7 +98,7 @@ Para almacenar el modelo en el disco, se usó el componente ORM (Object Relation
 ***
 # **Implementación de variabilidad (pendiente)**
 
-## **Escenario**
+## **Gestión de usuarios por redes sociales**
 
 Estrategia: XXXX
 
