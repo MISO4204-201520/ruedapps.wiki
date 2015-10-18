@@ -106,9 +106,9 @@ Para almacenar el modelo en el disco, se usó el componente ORM (Object Relation
 
 ## **Interfaces e Inyección de Dependencias**
 
-Característica: Reportes
+**Característica:** Reportes
 
-Justificación: Para responder a la implementación de distintos reportes se propone hacer uso de una única interfaz que define una serie de funcionalidades básicas al momento de visualizar métricas. A partir de dicha interfaz se tendrán distintas implementaciones que respondan a las categorías de reportes definidas en el proyecto. Con lo anterior será posible efectuar una inyección de dependencias dependiendo del tipo o tipos de reporte que se necesiten para un producto en específico.
+**Justificación:** Para responder a la implementación de distintos reportes se propone hacer uso de una única interfaz que define una serie de funcionalidades básicas al momento de visualizar métricas. A partir de dicha interfaz se tendrán distintas implementaciones que respondan a las categorías de reportes definidas en el proyecto. Con lo anterior será posible efectuar una inyección de dependencias dependiendo del tipo o tipos de reporte que se necesiten para un producto en específico.
 
 ## **Aspectos**
 
