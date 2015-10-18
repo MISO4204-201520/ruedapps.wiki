@@ -130,6 +130,6 @@ Justificación: YYY
 
 ## **Patrones: Builder**
 
-Componente: XXXX
+Característica: Configurador de Bicicletas
 
-Justificación: YYY
+Justificación: La variabilidad expuesta en el configurador de bicicletas (diferentes bicicletas constituidas por distintas partes)
