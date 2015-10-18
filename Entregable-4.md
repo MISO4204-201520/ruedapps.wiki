@@ -98,13 +98,13 @@ Para almacenar el modelo en el disco, se usó el componente ORM (Object Relation
 ***
 # **Implementación de variabilidad (pendiente)**
 
-## **Condición sobre constante o variable**
+## **Condición sobre Constante o Variable**
 
-Característica: Gestión de Usuarios - Seguridad
+**Característica:** Varias (énfasis en vistas)
 
-Justificación: 
+Justificación: se empleará una condición sobre variable para identificar el tipo de dispositivo sobre el cual se encuentra renderizada la solución, con el fin de mostrar funcionalidades adicionales o modificaciones de diseño en la interfaz. Se hará especial énfasis en la distinción entre dispositivos móviles y de escritotio para responder a los requerimientos de usabilidad de la línea de productos.
 
-## **Interfaces e inyección de dependencias**
+## **Interfaces e Inyección de Dependencias**
 
 Característica: XXXX
 
@@ -132,4 +132,4 @@ Justificación: YYY
 
 **Característica:** Configurador de Bicicletas
 
-**Justificación:** La variabilidad expuesta en el configurador de bicicletas (diferentes bicicletas constituidas por distintas partes) se puede administrar al hacer uso del patrón builder. Con dicho patrón es posible modelar las distintas partes de la bicicleta, y construir el objeto de forma gradual teniendo en cuenta su complejidad estructural. 
+**Justificación:** La variabilidad expuesta en el configurador de bicicletas (diferentes bicicletas constituidas por distintas partes) se puede administrar al hacer uso del patrón builder. Con dicho patrón es posible modelar las distintas partes de la bicicleta, y construir el objeto de forma gradual teniendo en cuenta su complejidad estructural. Con el patron builder se favorece la creación paso a paso del objeto, el manejo de su complejidad en el sistema, y el uso de distintas implementaciones para una misma parte.
