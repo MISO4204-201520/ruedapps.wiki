@@ -102,13 +102,13 @@ Para almacenar el modelo en el disco, se usó el componente ORM (Object Relation
 
 **Característica:** Varias (énfasis en vistas)
 
-Justificación: se empleará una condición sobre variable para identificar el tipo de dispositivo sobre el cual se encuentra renderizada la solución, con el fin de mostrar funcionalidades adicionales o modificaciones de diseño en la interfaz. Se hará especial énfasis en la distinción entre dispositivos móviles y de escritotio para responder a los requerimientos de usabilidad de la línea de productos.
+**Justificación:** Se empleará una condición sobre variable para identificar el tipo de dispositivo sobre el cual se encuentra renderizada la solución, con el fin de mostrar funcionalidades adicionales o modificaciones de diseño en la interfaz. Se hará especial énfasis en la distinción entre dispositivos móviles y de escritotio para responder a los requerimientos de usabilidad de la línea de productos.
 
 ## **Interfaces e Inyección de Dependencias**
 
-Característica: XXXX
+Característica: Reportes
 
-Justificación: YYY
+Justificación: Para responder a la implementación de distintos reportes se propone hacer uso de una única interfaz que define una serie de funcionalidades básicas al momento de visualizar métricas. A partir de dicha interfaz se tendrán distintas implementaciones que respondan a las categorías de reportes definidas en el proyecto. Con lo anterior será posible efectuar una inyección de dependencias dependiendo del tipo o tipos de reporte que se necesiten para un producto en específico.
 
 ## **Aspectos**
 
