@@ -98,14 +98,38 @@ Para almacenar el modelo en el disco, se usó el componente ORM (Object Relation
 ***
 # **Implementación de variabilidad (pendiente)**
 
-## **Gestión de usuarios por redes sociales**
+## **Condición sobre constante o variable**
 
-Estrategia: XXXX
+Característica: Gestión de Usuarios - Seguridad
+
+Justificación: 
+
+## **Interfaces e inyección de dependencias**
+
+Componente: XXXX
 
 Justificación: YYY
 
-## **Otro escenario**
+## **Aspectos**
 
-Estrategia: XXXX
+Característica: Gestión de Usuarios - Seguridad
+
+Justificación: Se hará uso de el patrón de aspectos para validar que el usuario se encuentre autenticado en las vistas y servicios que así lo requieran. Se adoptó esta estrategia ya que la validación de la autenticación supone una serie de líneas de código idénticas en todos los casos. Sin este patrón la implementación sería repetitiva e idéntica en los controladores respectivos, con una alta posibilidad de introducir errores humanos u omitir su inclusión en todos los controladores necesarios.
+
+## **Patrones: Decorator**
+
+Componente: XXXX
+
+Justificación: YYY
+
+## **Patrones: Factory**
+
+Componente: XXXX
+
+Justificación: YYY
+
+## **Patrones: Builder**
+
+Componente: XXXX
 
 Justificación: YYY
