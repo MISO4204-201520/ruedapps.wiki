@@ -106,7 +106,7 @@ Justificación:
 
 ## **Interfaces e inyección de dependencias**
 
-Componente: XXXX
+Característica: XXXX
 
 Justificación: YYY
 
@@ -124,12 +124,12 @@ Justificación: YYY
 
 ## **Patrones: Factory**
 
-Componente: XXXX
+**Característica:** Redes Sociales - Twitter & Facebook
 
-Justificación: YYY
+**Justificación:** Dado que se tienen distintas implementaciones para el uso de redes sociales en el sistema, se decidió hacer uso del patrón factory para manejar la creación de cada componente. Para este caso particular se seleccionó el uso de simple factory con el cual se delega la creación de las distintas implementaciones de redes sociales a una única clase. Esta clase creará una u otra solución dependiendo de información de entrada de la configuración suministrada.
 
 ## **Patrones: Builder**
 
-Característica: Configurador de Bicicletas
+**Característica:** Configurador de Bicicletas
 
-Justificación: La variabilidad expuesta en el configurador de bicicletas (diferentes bicicletas constituidas por distintas partes) se puede administrar al hacer uso del patrón builder. Con dicho patrón es posible modelar las distintas partes de la bicicleta, y construir el objeto de forma gradual teniendo en cuenta su complejidad estructural. 
+**Justificación:** La variabilidad expuesta en el configurador de bicicletas (diferentes bicicletas constituidas por distintas partes) se puede administrar al hacer uso del patrón builder. Con dicho patrón es posible modelar las distintas partes de la bicicleta, y construir el objeto de forma gradual teniendo en cuenta su complejidad estructural. 
