@@ -112,15 +112,15 @@ Justificación: YYY
 
 ## **Aspectos**
 
-Característica: Gestión de Usuarios - Seguridad
+**Característica:** Gestión de Usuarios - Seguridad
 
-Justificación: Se hará uso de el patrón de aspectos para validar que el usuario se encuentre autenticado en las vistas y servicios que así lo requieran. Se adoptó esta estrategia ya que la validación de la autenticación supone una serie de líneas de código idénticas en todos los casos. Sin este patrón la implementación sería repetitiva e idéntica en los controladores respectivos, con una alta posibilidad de introducir errores humanos u omitir su inclusión en todos los controladores necesarios.
+**Justificación:** Se hará uso de el patrón de aspectos para validar que el usuario se encuentre autenticado en las vistas y servicios que así lo requieran. Se adoptó esta estrategia ya que la validación de la autenticación supone una serie de líneas de código idénticas en todos los casos. Sin este patrón la implementación sería repetitiva e idéntica en los controladores respectivos, con una alta posibilidad de introducir errores humanos u omitir su inclusión en todos los controladores necesarios.
 
 ## **Patrones: Decorator**
 
-Componente: XXXX
+**Característica:** Desplazamiento - Individual & Grupal
 
-Justificación: YYY
+**Justificación:** Dado que el desplazamiento grupal supone el uso de las mismas funcionalidades del desplazamiento individual, y en adición la implementación de nuevos requerimientos que respondan a las necesidades de grupos de ciclistas que desean movilizarse en conjunto, se decidió hacer uso del patrón decorator. De esta manera, se tiene una clase que agrupa las funcionalidades de desplazamientos individuales, y una clase adicional que funciona como un wrapper alrededor de esta donde se definen las funcionalidades de desplazamientos grupales.
 
 ## **Patrones: Factory**
 
