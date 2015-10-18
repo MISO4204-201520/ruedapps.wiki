@@ -132,4 +132,4 @@ Para almacenar el modelo en el disco, se usó el componente ORM (Object Relation
 
 **Característica:** Configurador de Bicicletas
 
-**Justificación:** La variabilidad expuesta en el configurador de bicicletas (diferentes bicicletas constituidas por distintas partes) se puede administrar al hacer uso del patrón builder. Con dicho patrón es posible modelar las distintas partes de la bicicleta, y construir el objeto de forma gradual teniendo en cuenta su complejidad estructural. Con el patron builder se favorece la creación paso a paso del objeto, el manejo de su complejidad en el sistema, y el uso de distintas implementaciones para una misma parte.
+**Justificación:** La variabilidad expuesta en el configurador de bicicletas (diferentes bicicletas constituidas por distintas partes) se puede administrar al hacer uso del patrón builder. Con dicho patrón es posible modelar las distintas partes de la bicicleta, y construir el objeto de forma gradual teniendo en cuenta su complejidad estructural. Con el patrón builder se favorece la creación paso a paso del objeto, el manejo de su complejidad en el sistema, y el uso de distintas implementaciones para una misma parte.
