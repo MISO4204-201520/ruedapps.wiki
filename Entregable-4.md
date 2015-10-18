@@ -132,4 +132,4 @@ Justificación: YYY
 
 Característica: Configurador de Bicicletas
 
-Justificación: La variabilidad expuesta en el configurador de bicicletas (diferentes bicicletas constituidas por distintas partes)
+Justificación: La variabilidad expuesta en el configurador de bicicletas (diferentes bicicletas constituidas por distintas partes) se puede administrar al hacer uso del patrón builder. Con dicho patrón es posible modelar las distintas partes de la bicicleta, y construir el objeto de forma gradual teniendo en cuenta su complejidad estructural. 
