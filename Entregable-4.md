@@ -112,8 +112,9 @@ Para almacenar el modelo en el disco, se usó el componente ORM (Object Relation
 ## **Condición sobre Constante o Variable**
 
 **Característica:** Varias (énfasis en vistas)
+> Pendiente enumerar características
 
-**Justificación:** Se empleará una condición sobre variable para identificar el tipo de dispositivo sobre el cual se encuentra renderizada la solución, con el fin de mostrar funcionalidades adicionales o modificaciones de diseño en la interfaz. Se hará especial énfasis en la distinción entre dispositivos móviles y de escritotio para responder a los requerimientos de usabilidad de la línea de productos.
+**Justificación:** Se empleará una condición sobre variable para identificar el tipo de dispositivo sobre el cual se encuentra renderizada la solución, con el fin de mostrar funcionalidades adicionales o modificaciones de diseño en la interfaz. Se hará especial énfasis en la distinción entre dispositivos móviles y de escritorio para responder a los requerimientos de usabilidad de la línea de productos.
 
 ## **Interfaces e Inyección de Dependencias**
 
@@ -125,7 +126,7 @@ Para almacenar el modelo en el disco, se usó el componente ORM (Object Relation
 
 **Característica:** Gestión de Usuarios - Seguridad
 
-**Justificación:** Se hará uso de el patrón de aspectos para validar que el usuario se encuentre autenticado en las vistas y servicios que así lo requieran. Se adoptó esta estrategia ya que la validación de la autenticación supone una serie de líneas de código idénticas en todos los casos. Sin este patrón la implementación sería repetitiva e idéntica en los controladores respectivos, con una alta posibilidad de introducir errores humanos u omitir su inclusión en todos los controladores necesarios.
+**Justificación:** Se hará uso de el patrón de aspectos para validar que el usuario se encuentre autenticado en las vistas y servicios que así lo requieran. Se adoptó esta estrategia ya que la validación de la autorización supone una serie de líneas de código idénticas en todos los casos. Sin este patrón la implementación sería repetitiva e idéntica en los controladores respectivos, con una alta posibilidad de introducir errores u omitir su inclusión en todos los controladores requeridos.
 
 ## **Patrones: Decorator**
 
@@ -135,9 +136,9 @@ Para almacenar el modelo en el disco, se usó el componente ORM (Object Relation
 
 ## **Patrones: Factory**
 
-**Característica:** Redes Sociales - Twitter & Facebook
+**Característica:** Publicación en Redes Sociales - Twitter & Facebook
 
-**Justificación:** Dado que se tienen distintas implementaciones para el uso de redes sociales en el sistema, se decidió hacer uso del patrón factory para manejar la creación de cada componente. Para este caso particular se seleccionó el uso de simple factory con el cual se delega la creación de las distintas implementaciones de redes sociales a una única clase. Esta clase creará una u otra solución dependiendo de información de entrada de la configuración suministrada.
+**Justificación:** Dado que se tienen distintas implementaciones para la publicación de contenidos del sistema en redes sociales, se decidió hacer uso del patrón factory para manejar la creación del componente correspondiente. Para este caso particular se seleccionó el uso de simple factory con el cual se delega la creación de las distintas implementaciones de redes sociales a una única clase. Esta clase creará una u otra solución dependiendo de información de entrada de la configuración suministrada.
 
 ## **Patrones: Builder**
 
