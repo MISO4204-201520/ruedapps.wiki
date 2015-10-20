@@ -92,8 +92,8 @@ Elegido para construir páginas Web que se puedan adaptar a la pantalla del disp
 **Vistas: AngularJS**   
 Se usa para organizar la programación a nivel de cliente. Permite definir controladores que responden a los eventos en las páginas Web y se comunican con el servidor de aplicaciones por medio de operaciones estándar HTTP, usando JSON para enviar y recibir los datos asociados a las operaciones.
 
-**Mapas: Google Maps**   
-> Pendiente explicar por qué se eligió
+**Mapas: LeafLet - OpenStreetMaps**   
+Dado que Leaflet es un librería de Javascript que está montada sobre servicios gratuitos como OpenStreeMaps. Por el otro lado google maps provee todos los servicios que también provee leaflet, aunque su desvanjata viene a que despues de ciertas peticiones diarias, google comienza cobrar por el servicio. Al contrario LeafLet es gratuito todo el tiempo sin importar las peticiones que se le hagan.
 
 ## **Decisiones de tecnología - servidor**
 
