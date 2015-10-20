@@ -1,9 +1,7 @@
 ***
 # **Árbol de variabilidad**
 
-> Pendiente subir árbol actualizado
-
-![](https://docs.google.com/drawings/d/XXX/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1bF41O2MLx7M-Ic1taPZOCo_V8CkBEJ6qN8NvPalPKqc/pub?w=619&h=692)
 
 ***
 # **Diagramas de Software actualizados (características comunes)**
@@ -92,8 +90,8 @@ Elegido para construir páginas Web que se puedan adaptar a la pantalla del disp
 **Vistas: AngularJS**   
 Se usa para organizar la programación a nivel de cliente. Permite definir controladores que responden a los eventos en las páginas Web y se comunican con el servidor de aplicaciones por medio de operaciones estándar HTTP, usando JSON para enviar y recibir los datos asociados a las operaciones.
 
-**Mapas: LeafLet - OpenStreetMaps**   
-Dado que Leaflet es un librería de Javascript que está montada sobre servicios gratuitos como OpenStreeMaps. Por el otro lado google maps provee todos los servicios que también provee leaflet, aunque su desvanjata viene a que despues de ciertas peticiones diarias, google comienza cobrar por el servicio. Al contrario LeafLet es gratuito todo el tiempo sin importar las peticiones que se le hagan.
+**Mapas: OpenStreetMaps**   
+Se eligió este proveedor porque no tiene limitaciones de cantidades diarias de acceso, a diferencia de la versión gratuita de Google Maps que sí las tiene.
 
 ## **Decisiones de tecnología - servidor**
 
@@ -112,7 +110,18 @@ Para almacenar el modelo en el disco, se usó el componente ORM (Object Relation
 ## **Condición sobre Constante o Variable**
 
 **Característica:** Varias (énfasis en vistas)
-> Pendiente enumerar características
+
+Se usará una variable inicializada en el servidor y transmitida al cliente para activar opciones de menú de acuerdo a la configuración del producto. Las características opcionales que se activarán de esta manera son:
+
+* Métricas
+* Historial de viajes
+* Manejo de perfiles
+* Ingreso con red social
+* Compartir con redes sociales
+* Notificaciones
+* Reportes
+* Configurador de Bicicletas
+* Búsqueda de directorio por categorías
 
 **Justificación:** Se empleará una condición sobre variable para identificar el tipo de dispositivo sobre el cual se encuentra renderizada la solución, con el fin de mostrar funcionalidades adicionales o modificaciones de diseño en la interfaz. Se hará especial énfasis en la distinción entre dispositivos móviles y de escritorio para responder a los requerimientos de usabilidad de la línea de productos.
 
