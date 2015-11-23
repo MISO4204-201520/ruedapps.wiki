@@ -4,11 +4,11 @@
 ![](https://docs.google.com/drawings/d/1bF41O2MLx7M-Ic1taPZOCo_V8CkBEJ6qN8NvPalPKqc/pub?w=800&h=898)
 
 ***
-# **Diagramas de Software actualizados (características comunes)**
+# **Diagramas de Arquitectura (características comunes)**
 
 ## **Diagrama de Clases (modelo de dominio)**
 
-![](https://docs.google.com/drawings/d/1pNOzqMZcTAqH7Z8ly5hjXXz2YdtT3PQPjiTMCk3P1o4/pub?w=961&h=680)
+![](https://docs.google.com/drawings/d/13sqsv7ogJrRDEWlgaXP4c57HTO3b4uWAiP6_ysrV17E/pub?w=961&h=680)
 
 ## **Diagrama de Componentes**
 
