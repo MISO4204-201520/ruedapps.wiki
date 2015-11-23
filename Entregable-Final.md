@@ -107,35 +107,47 @@ Para almacenar el modelo en el disco, se usó el componente ORM (Object Relation
 ***
 # **Implementación de Variabilidad**
 
-## **Condición sobre Constante o Variable**
+## **Condición sobre Variable**
 
 **Característica:** Varias (énfasis en vistas)
 
 Se usará una variable inicializada en el servidor y transmitida al cliente para activar opciones de menú de acuerdo a la configuración del producto. Las características opcionales que se activarán de esta manera son:
 
-* Métricas
-* Historial de viajes
-* Manejo de perfiles
-* Ingreso con red social
-* Compartir con redes sociales
-* Notificaciones
-* Reportes
+* Rutas
+* Planear Recorridos
+* Recorridos Programados
+* Directorio
+* Histórico
 * Configurador de Bicicletas
-* Búsqueda de directorio por categorías
+* Mensajes
+* Mis Amigos
+* Mi Perfil
+* Reporte métricas
+* Reporte Histórico
+* Reporte Rutas
 
-**Justificación:** Se empleará una condición sobre variable para identificar el tipo de dispositivo sobre el cual se encuentra renderizada la solución, con el fin de mostrar funcionalidades adicionales o modificaciones de diseño en la interfaz. Se hará especial énfasis en la distinción entre dispositivos móviles y de escritorio para responder a los requerimientos de usabilidad de la línea de productos.
+**Justificación:** Se empleará una condición sobre variable para identificar las opciones elegidas en la configuración del producto, con el fin de mostrar funcionalidades adicionales o modificaciones de diseño en la interfaz.
 
-## **Interfaces e Inyección de Dependencias**
+## **Anotaciones**
+
+**Característica:** Funcionalidad opcional del producto: 
+
+* Ingreso con red social
+* Publicar en redes sociales
+* Gestión de amigos
+* Desplazamiento grupal
+* Histórico
+* Directorio de servicios por categorías
+* Sitios de interés
+* Alquiler de bicicletas
+* Notificaciones
+
+**Justificación:** Con las anotaciones se marca cuál es el código que se debe incluir en el compilado del producto cuando la funcionalidad opcional es elegida durante la configuración. Así se evita que el compilado incluya código que corresponde a funcionalidad opcional no elegida.
+## **Servicios**
 
 **Característica:** Reportes
 
-**Justificación:** Para responder a la implementación de distintos reportes se propone hacer uso de una única interfaz que define una serie de funcionalidades básicas al momento de visualizar métricas. A partir de dicha interfaz se tendrán distintas implementaciones que respondan a las categorías de reportes definidas en el proyecto. Con lo anterior será posible efectuar una inyección de dependencias dependiendo del tipo o tipos de reporte que se necesiten para un producto en específico.
-
-## **Aspectos**
-
-**Característica:** Gestión de Usuarios - Seguridad
-
-**Justificación:** Se hará uso de el patrón de aspectos para validar que el usuario se encuentre autenticado en las vistas y servicios que así lo requieran. Se adoptó esta estrategia ya que la validación de la autorización supone una serie de líneas de código idénticas en todos los casos. Sin este patrón la implementación sería repetitiva e idéntica en los controladores respectivos, con una alta posibilidad de introducir errores u omitir su inclusión en todos los controladores requeridos.
+**Justificación:** Para responder a la implementación de distintos reportes se propone hacer uso de una única interfaz que define una serie de parámetros comunes al momento de visualizar reportes. A partir de dicha interfaz se tendrán distintas implementaciones que respondan a los reportes disponibles en la configuración de producto. Con lo anterior será posible implementar cada reporte como un servicio independiente en el backend, que a partir de la interfaz común retorna el resultado propio de cada reporte.
 
 ## **Patrones: Decorator**
 
@@ -149,11 +161,14 @@ Se usará una variable inicializada en el servidor y transmitida al cliente para
 
 **Justificación:** Dado que se tienen distintas implementaciones para la publicación de contenidos del sistema en redes sociales, se decidió hacer uso del patrón factory para manejar la creación del componente correspondiente. Para este caso particular se seleccionó el uso de simple factory con el cual se delega la creación de las distintas implementaciones de redes sociales a una única clase. Esta clase creará una u otra solución dependiendo de información de entrada de la configuración suministrada.
 
+Este patrón está implementado en el front-end (Javascript).
+
 ## **Patrones: Builder**
 
 **Característica:** Configurador de Bicicletas
 
 **Justificación:** La variabilidad expuesta en el configurador de bicicletas (diferentes bicicletas constituidas por distintas partes) se puede administrar al hacer uso del patrón builder. Con dicho patrón es posible modelar las distintas partes de la bicicleta, y construir el objeto de forma gradual teniendo en cuenta su complejidad estructural. Con el patrón builder se favorece la creación paso a paso del objeto, el manejo de su complejidad en el sistema, y el uso de distintas implementaciones para una misma parte.
+***
 
 ***
 # **Productos Derivados**
