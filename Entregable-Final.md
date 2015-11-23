@@ -93,6 +93,9 @@ Se usa para organizar la programación a nivel de cliente. Permite definir contr
 **Mapas: OpenStreetMaps**   
 Se eligió este proveedor porque no tiene limitaciones de cantidades diarias de acceso, a diferencia de la versión gratuita de Google Maps que sí las tiene.
 
+**Autenticación Redes Sociales: oauth.io**   
+Esta plataforma que terceriza la authenticación con diferentes Redes sociales, de donde se encuentra Twitter y Facebook. De esta forma lo unico que se cambia son las URLs con las cuales se accede a información de los usuarios.
+
 ## **Decisiones de tecnología - servidor**
 
 **Controladores: Play Framework**   
