@@ -180,10 +180,16 @@ Este patrón está implementado en el front-end (Javascript).
 
 ![](https://docs.google.com/drawings/d/1kZNqiHoZGGrMAjopjPGN5ZBae74pBpcxP4Jqn1R06GY/pub?w=960&h=720)
 
+Para el producto básico se seleccionaron 14 features del árbol de variabilidad, procurando hacer una selección mínima de las posibilidades brindadas por la línea de productos. 
+
 ## **Producto Intermedio**
 
 ![](https://docs.google.com/drawings/d/1Bfyj4ypW8uWW2Oy611m33ovzDFRLVQ_O9TpjCsZiLdc/pub?w=960&h=720)
 
+Para el producto intermedio se seleccionaron 24 features del árbol de variabilidad. Para esta configuración se incluyeron ciertas características opcionales, así como un par de funcionalidades asociadas a relaciones de tipo "or".
+
 ## **Producto Avanzado**
 
 ![](https://docs.google.com/drawings/d/1y_fPO_pgR9Akj0-X9GdJETSjGLej7z_tdNQc7svLvNM/pub?w=960&h=720)
+
+Para el producto avanzado se seleccionaron 29 features del árbol de variabilidad. Para esta configuración se procuró incluir todas las funcionalidades posibles a excepción del feature "Notificaciones" con el fin de garantizar escenarios a semejantes a situaciones reales.
