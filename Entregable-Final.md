@@ -158,7 +158,7 @@ Se usará una variable inicializada en el servidor y transmitida al cliente para
 ***
 # **Productos Derivados**
 
-## **Producto**
+## **Producto Básico**
 
 ## **Producto Intermedio**
 
