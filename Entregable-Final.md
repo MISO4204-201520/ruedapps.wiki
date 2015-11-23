@@ -162,6 +162,8 @@ Se usará una variable inicializada en el servidor y transmitida al cliente para
 
 ## **Producto Intermedio**
 
+![](https://docs.google.com/drawings/d/1Bfyj4ypW8uWW2Oy611m33ovzDFRLVQ_O9TpjCsZiLdc/pub?w=960&h=720)
+
 ## **Producto Avanzado**
 
 ![](https://docs.google.com/drawings/d/1y_fPO_pgR9Akj0-X9GdJETSjGLej7z_tdNQc7svLvNM/pub?w=960&h=720)
