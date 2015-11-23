@@ -8,7 +8,7 @@
 
 ## **Diagrama de Clases (modelo de dominio)**
 
-![](https://docs.google.com/drawings/d/13sqsv7ogJrRDEWlgaXP4c57HTO3b4uWAiP6_ysrV17E/pub?w=961&h=680)
+![](https://docs.google.com/drawings/d/13sqsv7ogJrRDEWlgaXP4c57HTO3b4uWAiP6_ysrV17E/edit?usp=sharing?w=961&h=680)
 
 ## **Diagrama de Componentes**
 
