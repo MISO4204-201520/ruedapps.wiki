@@ -1,1 +1,156 @@
-j
+***
+# **Árbol de variabilidad**
+
+![](https://docs.google.com/drawings/d/1bF41O2MLx7M-Ic1taPZOCo_V8CkBEJ6qN8NvPalPKqc/pub?w=800&h=898)
+
+***
+# **Diagramas de Software actualizados (características comunes)**
+
+## **Diagrama de Clases (modelo de dominio)**
+
+![](https://docs.google.com/drawings/d/1pNOzqMZcTAqH7Z8ly5hjXXz2YdtT3PQPjiTMCk3P1o4/pub?w=961&h=680)
+
+## **Diagrama de Componentes**
+
+![](https://docs.google.com/drawings/d/1wFz09blWuT4yebC0AvsXf7GK5XpeuvzB7vByqwc33r4/pub?w=952&h=488)
+
+### **Interfaces Presentación**
+
+#### **perfilController**
+* ``void registrar(string nombres, string apellidos, date fechaNacimiento, string sexo, string ciudad, string celular, string correoElectronico, string contrasenia)``
+* ``void login(string correoElectronico, string contrasenia)``
+* ``void editarPerfil(string perfilNombres, string perfilApellidos, date perfilFechaNacimiento, string perfilSexo, string perfilCiudad, string perfilCelular, string perfilCorreoElectronico, string perfilContrasenia)``
+
+#### **recorridoController**
+* ``void guardahistorico(int ciclistaId, int recorridoId, double duracion, date fecha)``
+* ``void iniciaRecorrido(ubicacion origen, ubicacion destino)``
+* ``void onLocationFound(ubicacion ubicacion)``
+
+#### **mensajeController**
+* ``void conectar()``
+* ``void desconectar()``
+* ``void enviarMensaje(string remitente, string destinatario, string texto)``
+
+#### **directorioServiciosController**
+* ``void registrarCategoria(String nombre, String descripcion)``
+* ``categorias[] retornarCategorias()``
+* ``void seleccionarCategoria(long idCategoria)``
+* ``serviciosPorCategoria[] retornarServiciosPorCategoria(long idCategoria)``
+* ``void registrarServicio(String nombre, String descripcion, String horario, String precio, String telefono, boolean domicilios, long idCategoria)``
+
+### **Interfaces Negocio**
+
+#### **PerfilKernelController**
+* ``Result LoginPost(LoginDTO postForm)``
+* ``Result LogOut()``
+* ``Result CrearUsuario(Ciclista postForm)``
+* ``Result CrearProveedor(Proveedor postForm)``
+* ``Result ActualizarUsuario(Ciclista postForm)``
+* ``Result<Ciclista> ConsultarUsuarioPorId(long id)``
+
+#### **RutaController**
+* ``Result SaveUbicacion(long id)``
+* ``Result<int> SaveRuta(Ruta postForm)``
+* ``Result<int> SaveRutaRecorrido(Ruta postForm)``
+* ``Result<int> SaveRecorrido(Recorrido postForm)``
+* ``Result<HistoricoRecorrido> SaveHistoricoRecorrido(HistoricoRecorrido postForm)``
+* ``Result ConsultarHistoricoPorId(long id)``
+* ``Result<List<historicoRecorridos>> ConsultarHistoricoPorUsuario(long id)``
+
+#### **MensajeController**
+* ``Result MensajePost(MensajeDTO postForm)``
+* ``WebSocket<JsonNode> MensajeSocket(JsonNode node)``
+
+#### **DirectorioServiciosKernelController**
+* ``Result<List<Categoria>> retornarCategorias()``
+* ``Result<List<Servicio>> retornarServiciosPorCategoria(long idCategoria)``
+* ``Result registrarCategoria()``
+* ``Result registrarServicio(long idCategoria)``
+* ``Result editarServicio()``
+* ``Result eliminarServicio()``
+
+## **Diagrama de Despliegue**
+
+![](https://docs.google.com/drawings/d/1C7AK9PErFI3BbvtUr3IahsQ-k43Yq_1yofdZr-a6rKA/pub?w=769&h=515)
+
+***
+# **Estrategia de Despliegue**
+
+## **Distribución de componentes**
+
+La arquitectura del sistema Ruedapps se basa en el patrón MVC (Modelo-Vista-Controlador). En la vista de componentes se puede ver que las vistas y parte de los controladores están en un paquete independiente al del modelo, que por su parte también tiene unos controladores asociados. Y en la vista de despliegue se muestra que el primer paquete se desplegará en el cliente (aplicación Web y móvil), mientras que el segundo estará en el servidor de aplicaciones. 
+
+Con esto se busca distribuir la ejecución del sistema entre el cliente y el servidor, de acuerdo a las capacidades de procesamiento y almacenamiento de cada uno. También se quiere controlar la cantidad de información que viaja entre el cliente y el servidor, teniendo en cuenta las limitaciones de ancho de banda que un dispositivo móvil suele tener.
+
+## **Decisiones de tecnología - cliente**
+
+**Layout: Bootstrap**   
+Elegido para construir páginas Web que se puedan adaptar a la pantalla del dispositivo que las presenta (PC, celular o tableta), a partir de controles y hojas de estilo estandarizadas.
+
+**Vistas: AngularJS**   
+Se usa para organizar la programación a nivel de cliente. Permite definir controladores que responden a los eventos en las páginas Web y se comunican con el servidor de aplicaciones por medio de operaciones estándar HTTP, usando JSON para enviar y recibir los datos asociados a las operaciones.
+
+**Mapas: OpenStreetMaps**   
+Se eligió este proveedor porque no tiene limitaciones de cantidades diarias de acceso, a diferencia de la versión gratuita de Google Maps que sí las tiene.
+
+## **Decisiones de tecnología - servidor**
+
+**Controladores: Play Framework**   
+Basado en Java y Scala, esta plataforma se usa para construir aplicaciones Web de manera rápida y eficiente, evitando el código rutinario y repetitivo propio de la plataforma JEE. Se adapta bien al patrón MVC, y en Ruedapps se usa para implementar los controladores de servidor que interactúan con los controladores de cliente de AngularJS.
+
+**Modelos: Modelo de dominio basado en JPA**   
+Se construyó un conjunto de clases que representan la información manejada por el sistema, incluyendo métodos que representan operaciones básicas del modelo, como comprobar y cifrar la contraseña. Se usaron anotaciones de JPA (Java Persistence API) para indicar cómo se debía guardar la información del modelo en un repositorio de datos relacional.
+
+**Persistencia: ORM EBean con base de datos SQLite**   
+Para almacenar el modelo en el disco, se usó el componente ORM (Object Relational Mapping) provisto por Play Framework, llamado EBean. Es más sencillo de configurar y operar que Hibernate. Y el motor de base de datos usado es SQLLite, que se basa en archivos y por ello es fácil de utilizar, transportar y mantener.
+
+***
+# **Implementación de Variabilidad**
+
+## **Condición sobre Constante o Variable**
+
+**Característica:** Varias (énfasis en vistas)
+
+Se usará una variable inicializada en el servidor y transmitida al cliente para activar opciones de menú de acuerdo a la configuración del producto. Las características opcionales que se activarán de esta manera son:
+
+* Métricas
+* Historial de viajes
+* Manejo de perfiles
+* Ingreso con red social
+* Compartir con redes sociales
+* Notificaciones
+* Reportes
+* Configurador de Bicicletas
+* Búsqueda de directorio por categorías
+
+**Justificación:** Se empleará una condición sobre variable para identificar el tipo de dispositivo sobre el cual se encuentra renderizada la solución, con el fin de mostrar funcionalidades adicionales o modificaciones de diseño en la interfaz. Se hará especial énfasis en la distinción entre dispositivos móviles y de escritorio para responder a los requerimientos de usabilidad de la línea de productos.
+
+## **Interfaces e Inyección de Dependencias**
+
+**Característica:** Reportes
+
+**Justificación:** Para responder a la implementación de distintos reportes se propone hacer uso de una única interfaz que define una serie de funcionalidades básicas al momento de visualizar métricas. A partir de dicha interfaz se tendrán distintas implementaciones que respondan a las categorías de reportes definidas en el proyecto. Con lo anterior será posible efectuar una inyección de dependencias dependiendo del tipo o tipos de reporte que se necesiten para un producto en específico.
+
+## **Aspectos**
+
+**Característica:** Gestión de Usuarios - Seguridad
+
+**Justificación:** Se hará uso de el patrón de aspectos para validar que el usuario se encuentre autenticado en las vistas y servicios que así lo requieran. Se adoptó esta estrategia ya que la validación de la autorización supone una serie de líneas de código idénticas en todos los casos. Sin este patrón la implementación sería repetitiva e idéntica en los controladores respectivos, con una alta posibilidad de introducir errores u omitir su inclusión en todos los controladores requeridos.
+
+## **Patrones: Decorator**
+
+**Característica:** Desplazamiento - Individual & Grupal
+
+**Justificación:** Dado que el desplazamiento grupal supone el uso de las mismas funcionalidades del desplazamiento individual, y en adición la implementación de nuevos requerimientos que respondan a las necesidades de grupos de ciclistas que desean movilizarse en conjunto, se decidió hacer uso del patrón decorator. De esta manera, se tiene una clase que agrupa las funcionalidades de desplazamientos individuales, y una clase adicional que funciona como un wrapper alrededor de esta donde se definen las funcionalidades de desplazamientos grupales.
+
+## **Patrones: Factory**
+
+**Característica:** Publicación en Redes Sociales - Twitter & Facebook
+
+**Justificación:** Dado que se tienen distintas implementaciones para la publicación de contenidos del sistema en redes sociales, se decidió hacer uso del patrón factory para manejar la creación del componente correspondiente. Para este caso particular se seleccionó el uso de simple factory con el cual se delega la creación de las distintas implementaciones de redes sociales a una única clase. Esta clase creará una u otra solución dependiendo de información de entrada de la configuración suministrada.
+
+## **Patrones: Builder**
+
+**Característica:** Configurador de Bicicletas
+
+**Justificación:** La variabilidad expuesta en el configurador de bicicletas (diferentes bicicletas constituidas por distintas partes) se puede administrar al hacer uso del patrón builder. Con dicho patrón es posible modelar las distintas partes de la bicicleta, y construir el objeto de forma gradual teniendo en cuenta su complejidad estructural. Con el patrón builder se favorece la creación paso a paso del objeto, el manejo de su complejidad en el sistema, y el uso de distintas implementaciones para una misma parte.
