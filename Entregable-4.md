@@ -1,7 +1,7 @@
 ***
 # **Árbol de variabilidad**
 
-![](https://docs.google.com/drawings/d/1bF41O2MLx7M-Ic1taPZOCo_V8CkBEJ6qN8NvPalPKqc/pub?w=619&h=692)
+![](https://docs.google.com/drawings/d/1bF41O2MLx7M-Ic1taPZOCo_V8CkBEJ6qN8NvPalPKqc/pub?w=800&h=898)
 
 ***
 # **Diagramas de Software actualizados (características comunes)**
