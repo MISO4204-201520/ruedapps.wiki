@@ -194,15 +194,11 @@ Para el producto avanzado se seleccionaron 29 features del árbol de variabilida
 ***
 # **Vídeos**
 
-## **Derivación Producto**
-<a href="https://youtu.be/S_zBfHKPkzo" target="_blank"><img src="http://img.youtube.com/vi/mJAxaCutKXA/0.jpg" alt="Derivación producto" width="480" height="360" border="10" /></a>
-
 ## **Funcionamiento Producto**
-<a href="https://youtu.be/McbUsU0IViQ" target="_blank"><img src="http://img.youtube.com/vi/mJAxaCutKXA/0.jpg" alt="Derivación producto" width="480" height="360" border="10" /></a>
+<a href="https://youtu.be/McbUsU0IViQ" target="_blank"><img src="http://img.youtube.com/vi/McbUsU0IViQ/0.jpg" alt="Derivación producto" width="480" height="360" border="10" /></a>
 
-
-## **Funcionamiento Producto**
-<a href="https://youtu.be/McbUsU0IViQ" target="_blank"><img src="http://img.youtube.com/vi/mJAxaCutKXA/0.jpg" alt="Derivación producto" width="480" height="360" border="10" /></a>
+## **Derivación producto**
+<a href="https://youtu.be/mJAxaCutKXA" target="_blank"><img src="http://img.youtube.com/vi/mJAxaCutKXA/0.jpg" alt="Derivación producto" width="480" height="360" border="10" /></a>
 
 
 ## **Presentación Final**
