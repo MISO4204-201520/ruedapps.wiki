@@ -195,8 +195,6 @@ Para el producto avanzado se seleccionaron 29 features del árbol de variabilida
 # **Vídeos**
 
 ## **Derivación Producto**
-[Derivación productos ruedapps](https://www.youtube.com/watch?v=mJAxaCutKXA&feature=youtu.be&hd=1)
-
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=mJAxaCutKXA&feature=youtu.be&hd=1" target="_blank"><img src="http://img.youtube.com/vi/mJAxaCutKXA/0.jpg" alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=mJAxaCutKXA&feature=youtu.be&hd=1" target="_blank"><img src="http://img.youtube.com/vi/mJAxaCutKXA/0.jpg" alt="Derivación producto" width="480" height="360" border="10" /></a>
 
 ## **Funcionamiento Producto**
