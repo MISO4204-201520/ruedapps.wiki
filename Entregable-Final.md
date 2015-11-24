@@ -190,3 +190,11 @@ Para el producto intermedio se seleccionaron 24 features del árbol de variabili
 Para el producto avanzado se seleccionaron 29 features del árbol de variabilidad. Para esta configuración se procuró incluir todas las funcionalidades posibles a excepción del feature "Notificaciones" con el fin de garantizar escenarios a semejantes a situaciones reales.
 
 ![](https://docs.google.com/drawings/d/1y_fPO_pgR9Akj0-X9GdJETSjGLej7z_tdNQc7svLvNM/pub?w=960&h=720)
+
+***
+# **Vídeos**
+
+## **Derivación Producto**
+[Derivación productos ruedapps](https://www.youtube.com/watch?v=mJAxaCutKXA&feature=youtu.be&hd=1)
+
+## **Funcionamiento Producto**
