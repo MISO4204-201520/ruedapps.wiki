@@ -206,4 +206,4 @@ Para el producto avanzado se seleccionaron 29 features del árbol de variabilida
 
 
 ## **Presentación Final**
-<a href="https://docs.google.com/presentation/d/1mVlpkmlxwq3lUuEKBZH_VO3PZE7Aq_IoCfzUNSKYAzI/pub?start=true&loop=false&delayms=3000"><img src="href="https://www.enterpriseirregulars.com/wp-content/uploads/2015/08/presentation.png" alt="Presetación Final" width="480" height="360" border="10" /></a>
+<a href="https://docs.google.com/presentation/d/1mVlpkmlxwq3lUuEKBZH_VO3PZE7Aq_IoCfzUNSKYAzI/pub?start=true&loop=false&delayms=3000"><img src="https://www.enterpriseirregulars.com/wp-content/uploads/2015/08/presentation-300x225.png" alt="Presetación Final" width="480" height="360" border="10" /></a>
